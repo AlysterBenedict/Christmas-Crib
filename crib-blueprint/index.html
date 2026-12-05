@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bethlehem Grotto-Stable Crib — 3D Blueprint &amp; Build Studio</title>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-star" aria-hidden="true">✦</span>
+        <div>
+          <h1>Bethlehem Grotto-Stable Crib</h1>
+          <span class="brand-sub">34 × 18 × 24 in Period-Realistic Modular Blueprint</span>
+        </div>
+      </div>
+      <nav class="nav-tabs" aria-label="Primary sections">
+        <button id="tab-assembly" class="nav-tab active" data-route="assembly">
+          <span class="tab-icon">🏗</span> 3D Step-by-Step Assembly
+        </button>
+        <button id="tab-materials" class="nav-tab" data-route="materials">
+          <span class="tab-icon">📋</span> Materials &amp; Cut-List Dashboard
+        </button>
+      </nav>
+      <div class="topbar-meta">
+        <span id="phase-pill" class="phase-pill">Phase 1 · Prep</span>
+        <span id="step-badge" class="step-badge">Step 1 / 48</span>
+      </div>
+    </header>
+
+    <main id="view-assembly" class="view-assembly active">
+      <aside id="step-panel" class="step-panel" aria-label="Step instructions"></aside>
+
+      <section class="viewport-wrap">
+        <div id="toolbar" class="toolbar" aria-label="Viewport tools"></div>
+        <div id="canvas-container" class="canvas-container">
+          <div id="labels-container" class="labels-container"></div>
+        </div>
+        <div id="tooltip" class="part-tooltip hidden" role="status"></div>
+        <div id="legend-chip" class="legend-chip">
+          Drag: Orbit · Right-drag: Pan · Scroll: Zoom · Click part: Inspect
+        </div>
+        <div id="timeline-bar" class="timeline-bar" aria-label="Assembly timeline"></div>
+      </section>
+    </main>
+
+    <main id="view-materials" class="view-materials"></main>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
