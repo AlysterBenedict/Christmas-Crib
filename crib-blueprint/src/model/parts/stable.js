@@ -108,8 +108,8 @@ export function buildStableParts() {
         { step: 25, matKey: 'woodWalnut' },
         { step: 42, matKey: 'woodWeathered' }
       ],
-      cut: { stock: 'sq6', length: 8.0, qty: 2, use: 'Back ledger beam seated in rock' },
-      label: 'Back Ledger Beam (14 in at Rock Face)',
+      cut: { stock: 'sq6', length: 8.0, qty: 2, use: 'Back ledger beam seated at sanctuary portal' },
+      label: 'Back Ledger Beam (14 in at Sanctuary Portal)',
       dimsText: '14 in spliced 8+6 & 6+8 at h = 13", z = 9"',
       explode: [0, 3.5, 0.5]
     })

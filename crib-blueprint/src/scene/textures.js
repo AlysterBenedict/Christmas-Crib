@@ -375,7 +375,7 @@ function drawGridOverlay() {
   }
 
   zoneBox(0.5, 17.2, 33.5, 17.8, 'BACKDROP SLOT (z=17.5")', 'rgba(147, 197, 253, 1)');
-  zoneBox(5, 9, 21, 17, 'GROTTO (x 5-21, z 9-17)', 'rgba(251, 191, 36, 1)');
+  zoneBox(6.5, 9, 19.5, 16.7, 'WOOD SANCTUARY (x 6.5-19.5)', 'rgba(251, 191, 36, 1)');
   zoneBox(6, 4.5, 20, 9, 'STABLE (x 6-20, z 4.5-9)', 'rgba(245, 158, 11, 1)');
   zoneBox(21, 9, 34, 18, 'TERRACE L1 (x 21-34)', 'rgba(167, 243, 208, 1)');
   zoneBox(26, 13, 34, 18, 'TERRACE L2 (+2")', 'rgba(110, 231, 183, 1)');

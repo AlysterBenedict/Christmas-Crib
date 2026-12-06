@@ -207,7 +207,7 @@ export function buildIdolsParts() {
       group: 'idol_stable_animals',
       step: 44,
       object3D: animalsGrp,
-      label: 'Ox & Donkey Inside Grotto',
+      label: 'Ox & Donkey Inside Sanctuary',
       dimsText: 'Ox 5.2×3.5 in at (9.6", 11.4"); Donkey 4.8×4.4 in at (16.4", 11.4")',
       explode: [0, 3.0, 1.0],
       isIdol: true

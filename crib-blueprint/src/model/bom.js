@@ -146,48 +146,48 @@ export function computeBOM(parts, steps) {
       category: 'Rock, Foam & Terrain',
       name: 'Thermocol (EPS) Sheets — 1 inch thick',
       spec: 'Standard 1 m × 0.5 m × 25 mm (1 in) high-density sheets',
-      qty: 6,
+      qty: 2,
       unit: 'sheets',
-      minPrice: 360,
-      maxPrice: 540,
+      minPrice: 120,
+      maxPrice: 180,
       shop: 'Stationery / Packaging Shop',
-      notes: 'Used for 14 grotto layers, Terraces L1/L2, steps & meadow mound.'
+      notes: 'Only for low 1–2 in stepped ground terraces & meadow mound; main crib structure is 100% wood.'
     },
     {
       id: 'wall_putty',
       category: 'Rock, Foam & Terrain',
       name: 'White Acrylic Wall Putty',
-      spec: 'Birla White / Asian Paints 1 kg pouch',
+      spec: 'Birla White / Asian Paints 1 kg pouch (used ~150 g)',
       qty: 1,
       unit: 'kg pack',
       minPrice: 80,
       maxPrice: 95,
       shop: 'Hardware / Paint Shop',
-      notes: 'Creates hard stone crust over papier-mâché.'
+      notes: 'Creates hard textured rock finish over low ground terraces.'
     },
     {
       id: 'pop',
       category: 'Rock, Foam & Terrain',
       name: 'Plaster of Paris (POP)',
-      spec: '1 kg bag (used ~150 g mixed into putty for rock grit)',
+      spec: '1 kg bag (optional ~50 g mixed into putty for rock grit)',
       qty: 1,
       unit: 'kg pack',
       minPrice: 45,
       maxPrice: 60,
       shop: 'Hardware / Craft Shop',
-      notes: 'Speeds up putty skin set and sharpens carved limestone edges.'
+      notes: 'Optional pinch mixed into putty for sharp ground terrace edges.'
     },
     {
       id: 'newspaper',
       category: 'Rock, Foam & Terrain',
       name: 'Old Newspaper (Papier-Mâché)',
-      spec: '4–5 full double sheets torn into 1–2 in strips',
-      qty: 5,
+      spec: '2 double sheets torn into 1–2 in strips',
+      qty: 2,
       unit: 'sheets',
       minPrice: 0,
       maxPrice: 0,
       shop: 'Free / Home',
-      notes: 'Protects thermocol from paint solvents and binds foam layers.'
+      notes: 'Seals ground terrace foam from paint.'
     },
     {
       id: 'cardboard_tube',
@@ -461,7 +461,7 @@ export function computeBOM(parts, steps) {
       minPrice: 300,
       maxPrice: 420,
       shop: 'Electrical / Craft / Online',
-      notes: 'String A: Grotto arch; String B: Eaves; String C: Skyline + Star.'
+      notes: 'String A: Sanctuary arch; String B: Eaves; String C: Skyline + Star.'
     },
     {
       id: 'led_tealight',
@@ -507,7 +507,6 @@ export function computeBOM(parts, steps) {
     { name: 'Snap-Off Utility Craft Knife + Extra Blades', desc: 'Clean thermocol carving, sunboard & mount-board cutting.' },
     { name: 'Steel Ruler (12 in & 24 in) + Cutting Mat', desc: 'Accurate layout grid & straight-edge knife scoring.' },
     { name: 'Junior Hacksaw', desc: 'Square, splinter-free cuts on 6 mm sticks & cardboard well drum.' },
-    { name: 'Old Flat Screwdriver + Candle', desc: 'Heated tip melts neat hidden wire channels in back of thermocol grotto.' },
     { name: 'Scissors (Craft + Heavy)', desc: 'Trimming thatch bundles, butter paper, cardstock palm fronds & twine.' },
     { name: 'Clothespins / Binder Clips (6–8)', desc: 'Clamping laminated doubled posts and 14 in spliced beams while Fevicol SH dries.' },
     { name: 'Putty Knife / Old Spoon + Mixing Bowl', desc: 'Mixing and stippling wall putty + POP stone skin.' },

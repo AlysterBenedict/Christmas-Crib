@@ -52,9 +52,9 @@ export function buildWorkbenchAndTable() {
   benchTop.position.copy(wbPos);
   kitGrp.add(benchTop);
 
-  // Thermocol sheets stack
-  const thermoStack = makeMesh(new THREE.BoxGeometry(6, 2.2, 4.5), 'thermocol');
-  thermoStack.position.set(wbPos.x + 5.5, wbPos.y + 1.5, wbPos.z - 3.2);
+  // Small 2-sheet thermocol stack (for low 1-2" stepped ground terraces only)
+  const thermoStack = makeMesh(new THREE.BoxGeometry(5.5, 0.9, 4.0), 'thermocol');
+  thermoStack.position.set(wbPos.x + 5.5, wbPos.y + 0.85, wbPos.z - 3.2);
   kitGrp.add(thermoStack);
 
   // Glue gun silhouette
@@ -87,11 +87,11 @@ export function buildWorkbenchAndTable() {
     kitGrp.add(b);
   });
 
-  // Ice-cream stick packs (2 bundles of 150)
-  for (let p = 0; p < 2; p++) {
-    for (let s = 0; s < 14; s++) {
+  // Ice-cream stick packs (3 taller bundles for all-wood sanctuary + roof + fence)
+  for (let p = 0; p < 3; p++) {
+    for (let s = 0; s < 22; s++) {
       const stick = makeMesh(getIceCreamStickGeometry(), 'icsRaw');
-      stick.position.set(wbPos.x - 5.5 + p * 5.2, wbPos.y + 0.5 + s * 0.09, wbPos.z - 2.5);
+      stick.position.set(wbPos.x - 6.2 + p * 4.9, wbPos.y + 0.5 + s * 0.085, wbPos.z - 2.6);
       stick.rotation.y = (s % 2) * 0.04;
       kitGrp.add(stick);
     }
@@ -105,7 +105,7 @@ export function buildWorkbenchAndTable() {
       removeStep: 4,
       object3D: kitGrp,
       label: 'Workbench Materials & Tools Kit',
-      dimsText: 'Thermocol, paints, glue gun, saw & ICS bundles',
+      dimsText: '6 mm sticks, 550+ ICS bundles, paints, glue gun & saw',
       explode: [0, 2, 0],
       isEnvelopeExempt: true
     })
@@ -113,7 +113,7 @@ export function buildWorkbenchAndTable() {
 
   // Step 1 raw 12" square sticks (removed at Step 2 when cut)
   const rawSticksGrp = new THREE.Group();
-  for (let i = 0; i < 16; i++) {
+  for (let i = 0; i < 24; i++) {
     const row = Math.floor(i / 8);
     const col = i % 8;
     const st = makeMesh(new THREE.BoxGeometry(12, STOCK.sq6.h, STOCK.sq6.w), 'woodRaw');

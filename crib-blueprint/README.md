@@ -1,6 +1,6 @@
-# Bethlehem Grotto-Stable Crib — 3D Blueprint & Build Studio
+# Wooden Bethlehem Sanctuary Crib — 3D Blueprint & Build Studio
 
-An interactive, single-file offline Three.js blueprint and step-by-step assembly guide tailored for a **34 × 18 in** display table (max height **24 in**) using craft-grade **6 mm × 12 in** square wooden sticks, **4.5 × 0.4 in** ice-cream sticks, thermocol sheets, sunboard, and locally available Indian craft-shop materials.
+An interactive, single-file offline Three.js blueprint and step-by-step assembly guide tailored for a **34 × 18 in** display table (max height **24 in**) where the entire main sanctuary, arched ribs, Angel Loft, plank walls, lean-to stable, and fence are built purely from craft-grade **6 mm × 12 in** square wooden sticks and **4.5 × 0.4 in** ice-cream sticks (with just 2 small thermocol sheets for stepped ground terrain).
 
 ## Quick Start (Offline)
 Double-click **`crib-blueprint.html`** in the parent folder — it opens directly in Chrome, Edge, or Firefox with zero internet or server required.

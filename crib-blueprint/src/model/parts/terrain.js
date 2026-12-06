@@ -85,9 +85,7 @@ export function buildTerrainParts() {
       object3D: l1Carved,
       stages: [
         { step: 10, matKey: 'thermocol' },
-        { step: 15, matKey: 'putty' },
-        { step: 16, matKey: 'limestoneBase' },
-        { step: 17, matKey: 'limestoneFinal' }
+        { step: 11, matKey: 'limestoneFinal' }
       ],
       label: 'Carved Terrace Level 1',
       dimsText: '13 × 8.2 × 1 in carved rock ledge',
@@ -105,9 +103,7 @@ export function buildTerrainParts() {
       object3D: l2Carved,
       stages: [
         { step: 10, matKey: 'thermocol' },
-        { step: 15, matKey: 'putty' },
-        { step: 16, matKey: 'limestoneBase' },
-        { step: 17, matKey: 'limestoneFinal' }
+        { step: 11, matKey: 'limestoneFinal' }
       ],
       label: 'Carved Terrace Level 2',
       dimsText: '8 × 4.2 × 1 in palm terrace',
@@ -131,9 +127,7 @@ export function buildTerrainParts() {
       object3D: stepsGrp,
       stages: [
         { step: 10, matKey: 'thermocol' },
-        { step: 15, matKey: 'putty' },
-        { step: 16, matKey: 'limestoneBase' },
-        { step: 17, matKey: 'limestoneFinal' }
+        { step: 11, matKey: 'limestoneFinal' }
       ],
       label: 'Carved Limestone Path Steps',
       dimsText: '2 steps rising 0.45" each at x 21.2–23.6"',
@@ -153,9 +147,7 @@ export function buildTerrainParts() {
       step: 11,
       object3D: moundMesh,
       stages: [
-        { step: 11, matKey: 'thermocol' },
-        { step: 15, matKey: 'putty' },
-        { step: 17, matKey: 'earthBase' }
+        { step: 11, matKey: 'earthBase' }
       ],
       label: 'Shepherd Meadow Mound',
       dimsText: '4.5 × 4 × 0.75 in rounded rise (x 0.5–5", z 7–11")',

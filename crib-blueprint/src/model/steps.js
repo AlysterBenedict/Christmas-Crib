@@ -1,8 +1,8 @@
 export const PHASES = [
   { id: 'Prep', label: 'Prep & Cutting', color: '#60a5fa', steps: [1, 3] },
   { id: 'Base', label: 'Base Board', color: '#a78bfa', steps: [4, 7] },
-  { id: 'Terrain', label: 'Thermocol Terrain', color: '#34d399', steps: [8, 11] },
-  { id: 'Grotto', label: 'Limestone Grotto', color: '#fbbf24', steps: [12, 17] },
+  { id: 'Terrain', label: 'Ground Terrain', color: '#34d399', steps: [8, 11] },
+  { id: 'Sanctuary', label: 'Wood Sanctuary', color: '#fbbf24', steps: [12, 17] },
   { id: 'Backdrop', label: 'Twilight Backdrop', color: '#818cf8', steps: [18, 22] },
   { id: 'Stable', label: 'Timber & Thatch Stable', color: '#f97316', steps: [23, 31] },
   { id: 'Props', label: 'Props & Foliage', color: '#2dd4bf', steps: [32, 36] },
@@ -19,7 +19,7 @@ export const STEPS = [
     title: 'Gather Materials, Tools & Clear Workbench',
     time: '30 min',
     instructions: [
-      'Unpack all materials listed on the Materials Dashboard: 12 mm MDF board (34 × 18 in / 86.4 × 45.7 cm), 6 mm × 12 in square craft sticks, 300+ ice-cream sticks, 1-inch thermocol sheets, sunboard, mount board, adhesives, paints, and 5 V USB LED strings.',
+      'Unpack all materials listed on the Materials Dashboard: 12 mm MDF board (34 × 18 in / 86.4 × 45.7 cm), 6 mm × 12 in square wooden craft sticks, 550+ standard ice-cream sticks, 2 × 1-inch thermocol sheets (ground terraces only), sunboard, mount board, adhesives, paints, and 5 V USB LED strings.',
       'Set up a flat workbench next to your 34 × 18 in display table with a cutting mat, steel ruler, junior hacksaw, sharp snap-off craft knife, sandpaper (120 & 220 grit), and hot glue gun.',
       'Group your Nativity idols nearby and verify your tallest standing figure is ~6.5 in (16.5 cm) so doorway clearances stay generous.'
     ],
@@ -39,8 +39,8 @@ export const STEPS = [
     camera: { pos: [45, 16, -8], target: [45, 2, 7] },
     materialsUsed: [
       { mat: 'sq6_sticks', qty: 'All square craft sticks' },
-      { mat: 'ics_sticks', qty: '250–300 ice-cream sticks' },
-      { mat: 'thermocol', qty: '6 sheets (1 in thick)' }
+      { mat: 'ics_sticks', qty: '550–600 ice-cream sticks' },
+      { mat: 'thermocol', qty: '2 sheets (terrain terraces only)' }
     ]
   },
   {
@@ -49,7 +49,7 @@ export const STEPS = [
     title: 'Cut Square Craft Sticks Per Cut List',
     time: '35 min',
     instructions: [
-      'Measure with a steel ruler and pencil-mark all 6 mm square craft sticks according to the Cut List: 8 × 10.5 in (26.7 cm) posts, 4 × 8.0 in (20.3 cm) & 4 × 6.0 in (15.2 cm) beam splices, 6 × 6.5 in (16.5 cm) rafters, 4 × 4.5 in (11.4 cm) ties/well, 6 × 3.0 in (7.6 cm) knee braces, 2 × 11.5 in (29.2 cm) palm cores, 4 × 12 in & 2 × 10 in slot rails, and 2 × 1.5 in pegs.',
+      'Measure with a steel ruler and pencil-mark all 6 mm square craft sticks per the Cut List: full 12.0 in sanctuary posts (×10), 10.5 in stable posts (×8), 8.0 in & 5.0/6.0 in beam splices, 7.7 in side rails/sills (×6), 6.5–6.8 in rafters & loft joists, 4.5 in braces/ties, 3.0–3.6 in knee braces & loft rafters, 2.2–2.5 in arch chords, plus slot rails and 1.5 in pegs.',
       'Score each mark with a craft knife or saw cleanly using the junior hacksaw so ends sit square.',
       'Lightly sand cut ends with 220-grit sandpaper and bundle identical lengths with rubber bands or masking tape.'
     ],
@@ -80,7 +80,7 @@ export const STEPS = [
     time: '30 min',
     instructions: [
       'Mix burnt umber acrylic paint with water (about 1 part paint to 3 parts water) plus a drop of black to make a dark walnut wood wash.',
-      'Brush the walnut wash onto all cut square stick bundles (except the 2 locating pegs), plus ~90 ice-cream sticks (72 for the roof deck, 16 for the manger, and ~14 for ladder/crates/trough).',
+      'Brush the walnut wash onto the front lean-to stable sticks, ~90 roof/manger ice-cream sticks, and the 45 floor planks (leave the main sanctuary frame raw for crisp assembly visibility, then stain it together in Step 17).',
       'Wipe lightly with a rag after 10 seconds so wood grain shows through, then lay flat on newspaper to dry.'
     ],
     tips: [
@@ -140,8 +140,8 @@ export const STEPS = [
     time: '25 min',
     instructions: [
       'Measure from the front-left corner (0, 0) and draw a light 2-inch (5.1 cm) reference grid across the board with pencil or chalk.',
-      'Outline the exact footprints: Backdrop slot along z = 17.5 in (44.5 cm); Grotto footprint x = 5–21 in, z = 9–17 in; Stable front posts along z = 4.5 in (x = 6.5, 11.2, 15.8, 19.5 in); Terrace L1 x = 21–34 in, z = 9–18 in; Terrace L2 x = 26–34 in, z = 13–18 in; Sheep Pen x = 0.75–6 in, z = 1–6 in; Well center at (2.5, 12 in).',
-      'Mark the two grotto locating-peg centers clearly at (9 in, 13 in) and (17 in, 13 in).'
+      'Outline the exact footprints: Backdrop slot along z = 17.5 in (44.5 cm); Wood Sanctuary footprint x = 6.5–19.5 in, z = 9–16.7 in; Stable front posts along z = 4.5 in (x = 6.5, 11.2, 15.8, 19.5 in); Terrace L1 x = 21–34 in, z = 9–18 in; Terrace L2 x = 26–34 in, z = 13–18 in; Sheep Pen x = 0.75–6 in, z = 1–6 in; Well center at (2.5, 12 in).',
+      'Mark the two wooden sanctuary locating-peg centers clearly at (9 in, 13 in) and (17 in, 13 in).'
     ],
     tips: [
       'Snap-check the idol spacing by placing Mary, Joseph and the manger inside the drawn stable footprint before gluing anything.'
@@ -153,7 +153,7 @@ export const STEPS = [
     remove: [],
     paint: [],
     overlay: [
-      { from: [5, 0.2, 9], to: [21, 0.2, 9], label: 'Grotto 16 in (40.6 cm)' },
+      { from: [6.5, 0.2, 9], to: [19.5, 0.2, 9], label: 'Wood Sanctuary 13 in (33.0 cm)' },
       { from: [6, 0.2, 4.5], to: [20, 0.2, 4.5], label: 'Stable 14 in (35.6 cm)' },
       { from: [0, 0.2, 17.5], to: [34, 0.2, 17.5], label: 'Backdrop slot z = 17.5"' }
     ],
@@ -191,7 +191,7 @@ export const STEPS = [
   {
     id: 7,
     phase: 'Base',
-    title: 'Glue Backdrop Slot Rails & Grotto Locating Pegs',
+    title: 'Glue Backdrop Slot Rails & Sanctuary Locating Pegs',
     time: '20 min',
     instructions: [
       'Glue the front backdrop slot rail (12 + 12 + 10 in = 34 in / 86.4 cm) along z = 17.25 in using Fevicol SH (wood-to-MDF).',
@@ -300,202 +300,216 @@ export const STEPS = [
   {
     id: 11,
     phase: 'Terrain',
-    title: 'Shape Shepherd Meadow Mound (Left Front)',
-    time: '15 min',
+    title: 'Shape Meadow Mound, Seal & Paint Stepped Terrain',
+    time: '40 min (plus drying)',
     instructions: [
-      'Cut a 4.5 × 4 in (11.4 × 10.2 cm) oval piece of 1-inch thermocol.',
-      'Bevel and round the top gently down to a soft 0.75 in (1.9 cm) hillock, keeping a fairly flat crown so a shepherd idol stands steadily.',
-      'Glue it at x = 0.5–5.0 in, z = 7.0–11.0 in just behind the future sheep pen and right beside the well.'
+      'Cut a 4.5 × 4 in (11.4 × 10.2 cm) oval piece of 1-inch thermocol, bevel smoothly down to a 0.75 in (1.9 cm) hillock, and glue at x = 0.5–5.0 in, z = 7.0–11.0 in.',
+      'Cover only the low carved terraces, rock steps, and meadow mound with 1–2 layers of newspaper papier-mâché (diluted Fevicol MR) and a thin wall-putty skin so the ground landscaping sets rock-hard.',
+      'Once dry, paint the terrace cliffs and steps with limestone wash + cream dry-brush highlights, and paint the meadow mound earth brown ready for moss.'
     ],
     tips: [
-      'Test a standing 6.5 in shepherd idol on the rounded mound to be sure its base doesn’t wobble.'
+      'Finishing all ground terrain right now keeps the main wooden sanctuary build clean and smudge-free!'
     ],
-    safety: 'Check knife blade lock before bevel-shaving curved edges.',
-    glue: 'Fevicol MR',
-    dryTime: '15 min',
+    safety: 'Keep water-based acrylics and putty strictly on the ground terraces — never use solvent sprays on foam.',
+    glue: 'Fevicol MR + thin Wall Putty skin',
+    dryTime: '2–3 hrs',
     add: ['terrain_meadow'],
     remove: [],
-    paint: [],
+    paint: [
+      { group: 'terrain_l1_carved', stage: 11 },
+      { group: 'terrain_l2_carved', stage: 11 },
+      { group: 'terrain_steps', stage: 11 },
+      { group: 'terrain_meadow', stage: 11 }
+    ],
     overlay: [
       { from: [0.5, 0.8, 9], to: [5.0, 0.8, 9], label: 'Meadow mound 4.5 × 4 × 0.75 in' }
     ],
-    camera: { pos: [4, 9, -5], target: [3, 0.5, 9] },
-    materialsUsed: [{ mat: 'thermocol', qty: '1 oval (4.5 × 4 × 0.75 in)' }]
+    camera: { pos: [14, 13, -10], target: [15, 1.5, 11] },
+    materialsUsed: [
+      { mat: 'thermocol', qty: '1 oval (4.5 × 4 × 0.75 in)' },
+      { mat: 'newspaper', qty: '2 sheets papier-mâché' },
+      { mat: 'wall_putty', qty: '~150 g terrain skin' },
+      { mat: 'acrylic_paints', qty: 'Limestone & earth tones' }
+    ]
   },
 
-  // ======================== GROTTO (12-17) ========================
+  // ======================== WOOD SANCTUARY (12-17) ========================
   {
     id: 12,
-    phase: 'Grotto',
-    title: 'Stack 10 U-Shaped Thermocol Grotto Layers (h = 0–10 in)',
+    phase: 'Sanctuary',
+    title: 'Assemble Modular Sill Frame & 8 Vertical Posts (12 in)',
     time: '35 min',
     instructions: [
-      'Cut 10 identical U-shaped rectangles from 1-inch thermocol: outer size 16 × 8 in (40.6 × 20.3 cm), with a central front-opening cavity 11 in wide × 6 in deep (27.9 × 15.2 cm). Step the top 3 layers inward slightly (~0.8 in per layer) at the shoulders to begin forming the cave arch.',
-      'Important modular step: lay wax paper or cling film over the MDF base around the locating pegs (9, 13) and (17, 13) so the grotto does NOT glue permanently to the MDF!',
-      'Press Layer 1 gently onto the locating pegs to imprint sockets underneath, then stack and glue Layers 1 through 10 together with Fevicol MR + toothpicks.'
+      'Build the 13.0 × 7.7 in (33.0 × 19.6 cm) rectangular bottom sill frame on wax paper using 8.0 + 5.0 in spliced front/rear sticks (x = 6.5–19.5 in, z = 9.0 & 16.7 in) and 7.7 in side rails. Add two 4.1 in cross-ties with snug wooden socket collars slipping around the locating pegs at (9, 13) and (17, 13) — do NOT glue to the MDF board!',
+      'Erect the 8 full-length 12.0 in (30.5 cm) vertical square posts (doubling the two front corner posts at x = 6.5 and 19.5 in, z = 9.0 in; placing mid-side posts at z = 12.85 in; and 4 rear posts at x = 6.5, 10.8, 15.2, 19.5 in, z = 16.7 in).',
+      'Tack joints quickly with tiny hot-glue dots while Fevicol SH locks the timber-to-timber bond.'
     ],
     tips: [
-      'Save the 11 × 6 in U-cutout blocks — you can slice them up for rocks or cap layers!',
-      'Using locating pegs lets the entire grotto lift off intact for compact post-Christmas storage.'
+      'Using the locating pegs at (9, 13) & (17, 13) lets the entire wooden Sanctuary lift off in one piece for storage!'
     ],
-    safety: 'Never glue Layer 1 directly to the MDF board if you want the crib to remain modular.',
-    glue: 'Fevicol MR between foam layers + bamboo skewers',
-    dryTime: '25 min',
-    add: ['grotto_u_layers'],
+    safety: 'Keep wax paper under the sill frame during assembly so stray Fevicol does not bond the sanctuary permanently to the base.',
+    glue: 'Fevicol SH + Hot glue tack',
+    dryTime: '20 min',
+    add: ['sanctuary_base_posts'],
     remove: [],
     paint: [],
     overlay: [
-      { from: [5, 0, 9], to: [21, 0, 9], label: 'Grotto width 16 in (40.6 cm)' },
-      { from: [7.5, 5, 9], to: [18.5, 5, 9], label: 'Cave mouth 11 in (27.9 cm)' },
-      { from: [5, 0, 9], to: [5, 10, 9], label: '10 layers = 10 in (25.4 cm)' }
+      { from: [6.5, 0.3, 9.0], to: [19.5, 0.3, 9.0], label: 'Sanctuary Span 13.0 in (33.0 cm)' },
+      { from: [6.5, 0.2, 9.0], to: [6.5, 12.2, 9.0], label: '8 Full 12.0 in (30.5 cm) Posts' }
     ],
-    camera: { pos: [13, 16, -20], target: [13, 5.5, 12] },
-    materialsUsed: [{ mat: 'thermocol', qty: '10 U-layers (16 × 8 × 1 in)' }]
+    camera: { pos: [13, 14, -19], target: [13, 6.0, 12] },
+    materialsUsed: [
+      { mat: 'sq6_sticks', qty: '10 × 12", 2 × 8", 2 × 5", 2 × 7.7", 2 × 4.1"' },
+      { mat: 'fevicol_sh', qty: 'Structural frame joints' }
+    ]
   },
   {
     id: 13,
-    phase: 'Grotto',
-    title: 'Stack 4 Solid Dome Cap Layers (h = 10–14 in)',
-    time: '20 min',
+    phase: 'Sanctuary',
+    title: 'Fit Top Wall Plates, Mid Rails & 6 Wind-Braces',
+    time: '30 min',
     instructions: [
-      'Cut 4 solid thermocol roof-cap slabs from your U-cutouts and fresh sheet, stepping down in size: 15.2 × 7.8 in, 13.6 × 7.2 in, 11.2 × 6.4 in, and top cap 7.4 × 5.0 in.',
-      'Glue them sequentially atop Layer 10 so the total grotto height reaches 14.0 in (35.6 cm), leaving a flat 5 × 4 in crown ledge centered around (13 in, 12 in) for the kneeling angel.',
-      'Ensure the front face around z = 9 in, h = 13 in stays upright enough to support the stable ledger beam later.'
+      'Cap all 8 vertical posts at h = 12.375 in (31.4 cm) with continuous 8.0 + 5.0 in front/rear top wall plates and 7.7 in left/right side top plates.',
+      'Glue horizontal mid-height rails at h = 6.0 in (15.2 cm) across the rear wall and both side walls (leaving the front portal completely open).',
+      'Fit the 6 mitered 4.5 in (11.4 cm) 45° diagonal wind-braces across the upper side and rear corner bays to make the frame rock-solid.'
     ],
     tips: [
-      'Drive 3–4 long bamboo skewers vertically from the top cap down through several U-layers so the dome locks solid.'
+      'Check squareness across the top diagonals (front-left to rear-right == front-right to rear-left) before the braces cure.'
     ],
-    safety: 'Check total height with a ruler — keep top <= 14 in so the kneeling angel (4.5 in) stays well below the 24 in envelope.',
-    glue: 'Fevicol MR + vertical bamboo skewers',
+    safety: 'Hold corner frames steady with masking tape or small clamps while Fevicol SH sets.',
+    glue: 'Fevicol SH + Hot glue tack',
     dryTime: '20 min',
-    add: ['grotto_cap_layers'],
+    add: ['sanctuary_rails_braces'],
     remove: [],
     paint: [],
     overlay: [
-      { from: [21.2, 0, 12], to: [21.2, 14, 12], label: 'Total Grotto Height 14.0 in (35.6 cm)' },
-      { from: [10, 14.2, 12], to: [16, 14.2, 12], label: 'Flat Angel Ledge (h=14")' }
+      { from: [6.5, 12.5, 9.0], to: [19.5, 12.5, 9.0], label: 'Top Plates h = 12.4 in (31.5 cm)' },
+      { from: [6.5, 6.0, 16.7], to: [19.5, 6.0, 16.7], label: 'Mid Rail h = 6.0 in' }
     ],
-    camera: { pos: [13, 18, -10], target: [13, 8, 13] },
-    materialsUsed: [{ mat: 'thermocol', qty: '4 solid cap layers (from cutouts + sheet)' }]
+    camera: { pos: [21, 13, -15], target: [13, 6.5, 13] },
+    materialsUsed: [
+      { mat: 'sq6_sticks', qty: '3 × 8", 3 × 5", 4 × 7.7", 6 × 4.5"' }
+    ]
   },
   {
     id: 14,
-    phase: 'Grotto',
-    title: 'Sculpt Cave Archway, Rock Facets & Rear Wire Channel',
+    phase: 'Sanctuary',
+    title: 'Clad Shiplap Ice-Cream Stick Walls & Lattice Windows',
     time: '45 min',
     instructions: [
-      'Carve away the stepped corners inside the cave opening into a smooth natural limestone arch 11 in wide × 10 in high (27.9 × 25.4 cm), and hollow rough rocky pockets inside the vault.',
-      'Shape the outer flanks and dome slopes into craggy rock ledges, preserving the flat top angel ledge at (13 in, h = 14 in, z = 12 in) and a firm contact strip at (z = 9 in, h = 13 in) for the stable ledger beam.',
-      'Using an old screwdriver heated gently over a candle flame, melt a clean ½-inch deep vertical wire channel down the back wall of the grotto (centered around x = 13 in, z = 16.8 in) for hiding LED wires.'
+      'Trim 84 ice-cream sticks to ~4.15 in (10.5 cm) and glue them horizontally in 3 neat columns × 28 rows across the exterior rear posts (z = 16.86 in), leaving a small notch/clearance behind the centerline for LED wiring.',
+      'Clad the left (x = 6.34 in) and right (x = 19.66 in) walls with ~3.7 in horizontal ice-cream sticks (46 per side), framing an open 2.9 × 3.1 in square window bay on each side from h = 6.2 to 9.3 in.',
+      'Trim each side window with thin ice-cream stick frames and crisp X-lattice mullions so warm interior light filters sideways onto the shepherd meadow and terrace!'
     ],
     tips: [
-      'Glue small wedge-shaped thermocol offcuts around the arch mouth shoulders to build dramatic overhanging rock boulders.'
+      'Work upward row-by-row using a spare stick edge as a uniform spacer or tightly butt-joint each course.'
     ],
-    safety: 'Melt wire channels ONLY in a well-ventilated area (open window/balcony) — melting EPS foam gives off fumes.',
-    glue: 'Fevicol MR for shoulder rock boulders',
-    dryTime: '20 min',
-    add: ['grotto_carved'],
-    remove: ['grotto_u_layers', 'grotto_cap_layers'],
+    safety: 'Use heavy scissors or a sharp craft knife on a cutting mat to trim rounded ice-cream stick ends cleanly.',
+    glue: 'Fevicol SH + Hot glue tack',
+    dryTime: '25 min',
+    add: ['sanctuary_plank_walls'],
+    remove: [],
     paint: [],
     overlay: [
-      { from: [7.5, 0.2, 9], to: [18.5, 0.2, 9], label: 'Arched Mouth 11 in W × 10 in H' },
-      { from: [13, 0.2, 17], to: [13, 12.5, 17], label: 'Melted Rear Wire Channel' }
+      { from: [6.5, 0.5, 16.86], to: [19.5, 0.5, 16.86], label: 'Back Shiplap Wall (84 ICS)' },
+      { from: [6.3, 6.2, 11.4], to: [6.3, 9.3, 14.3], label: 'Lattice Window (2.9 × 3.1 in)' }
     ],
-    camera: { pos: [13, 12, -11], target: [13, 6.5, 12] },
-    materialsUsed: [{ mat: 'thermocol', qty: 'Offcut boulders' }]
+    camera: { pos: [2, 11, -13], target: [12, 6, 13] },
+    materialsUsed: [
+      { mat: 'ics_sticks', qty: '176 ice-cream sticks (84 back + 92 sides)' }
+    ]
   },
   {
     id: 15,
-    phase: 'Grotto',
-    title: 'Apply Papier-Mâché & Wall Putty Stone Skin',
-    time: '50 min (plus overnight dry)',
+    phase: 'Sanctuary',
+    title: 'Install 3 Faceted Timber Arch Ribs & 28 Ceiling Slats',
+    time: '35 min',
     instructions: [
-      'Tear newspaper into 1–2 inch strips and apply 2 overlapping coats over the carved grotto, terrace cliffs, rock steps, and meadow mound using Fevicol MR diluted 1:1 with water. Let dry ~2 hours.',
-      'Mix acrylic wall putty (with a pinch of Plaster of Paris for quick grip) to a thick peanut-butter paste. Stipple a 1–2 mm skin over all papier-mâché rock surfaces using a putty knife or stiff bristle brush.',
-      'While still tacky, drag a fork or stick horizontally to etch natural stratified limestone cracks and crevices.'
+      'Cut 21 short 2.5 in (6.4 cm) square stick segments with slight (~13°) mitered ends and assemble 3 parallel faceted arches curving from (x = 6.65, h = 6.5 in) up to an apex of h = 10.8 in (27.4 cm) at x = 13.0 in.',
+      'Mount the 3 arches at z = 9.05 in (front portal), z = 12.85 in (center), and z = 16.55 in (rear), braced upward to the top wall plates with 9 short ~2.2 in vertical truss struts.',
+      'Lay 28 longitudinal 3.85 in ice-cream stick ceiling slats flush atop the 7 outer chord faces (2 slats per chord × 2 bays front-to-back).'
     ],
     tips: [
-      'The papier-mâché + putty shell makes the thermocol rock hard as plaster, eliminates foam bead texture, and protects it from paints!'
+      'Assemble all 3 arches stacked over one full-size paper template so every curve matches identically!'
     ],
-    safety: 'Rinse putty tools in a bucket of water (never pour thick putty/POP slurry down household sink drains).',
-    glue: 'Fevicol MR (papier-mâché) + Wall Putty/POP skin',
-    dryTime: '4–8 hours (overnight best)',
-    add: [],
+    safety: 'Double-check crown clearance h = 10.8 in — leaves plenty of air above the ox (3.5 in) and donkey (4.4 in).',
+    glue: 'Fevicol SH',
+    dryTime: '25 min',
+    add: ['sanctuary_arch_ribs'],
     remove: [],
-    paint: [
-      { group: 'grotto_carved', stage: 15 },
-      { group: 'terrain_l1_carved', stage: 15 },
-      { group: 'terrain_l2_carved', stage: 15 },
-      { group: 'terrain_steps', stage: 15 },
-      { group: 'terrain_meadow', stage: 15 }
-    ],
+    paint: [],
     overlay: [
-      { from: [13, 14, 12], to: [13, 14, 12], label: 'Putty textured shell (2 mm)' }
+      { from: [6.65, 6.5, 9.05], to: [19.35, 6.5, 9.05], label: '12.7 in Timber Arch Span' },
+      { from: [13, 0.2, 9.05], to: [13, 10.8, 9.05], label: 'Arch Crown h = 10.8 in' }
     ],
-    camera: { pos: [15, 13, -12], target: [15, 6, 12] },
+    camera: { pos: [13, 10, -14], target: [13, 8, 12] },
     materialsUsed: [
-      { mat: 'newspaper', qty: '3–4 sheets torn strips' },
-      { mat: 'wall_putty', qty: '~400 g + 100 g POP' },
-      { mat: 'fevicol_mr', qty: '100 g diluted' }
+      { mat: 'sq6_sticks', qty: '21 × 2.5" chords + 9 × 2.2" struts' },
+      { mat: 'ics_sticks', qty: '28 ceiling slats' }
     ]
   },
   {
     id: 16,
-    phase: 'Grotto',
-    title: 'Paint Limestone Base Coat & Dark Crevice Wash',
-    time: '35 min',
+    phase: 'Sanctuary',
+    title: 'Build Clerestory Angel Loft, Balustrade & Shingled Roof',
+    time: '45 min',
     instructions: [
-      'Seal and base-coat the dried grotto, terrace cliffs, and steps with a warm rocky stone mix: Yellow Ochre + Burnt Umber + touch of White + touch of Black (warm dark taupey-limestone).',
-      'Once dry (20 min), flood crevices and inner cave walls with a watery dark wash (Black + Burnt Umber, 1:5 with water) and dab excess off raised ridges with a damp cloth.'
+      'Build 4 upper clerestory trusses (z = 9.0, 11.5, 14.1, 16.6 in) rising from the side top plates (h = 12.5 in) via 3.6 in sloped side rafters to flat 6.8 in horizontal loft joists at h = 13.85 in, tied with two 7.8 in longitudinal edge purlins.',
+      'Deck the flat Angel Loft (x = 9.5–16.5 in, z = 9.3–15.8 in, top h = 14.0 in) with 32 ice-cream sticks (4.0 in long) plus a 0.6 in rustic side/rear balustrade (open at the front for the Kneeling Angel).',
+      'Shingle the left and right sloped upper roof cheeks (x = 5.7–9.6 & 16.4–20.3 in) with 72 overlapping 2.1 in ice-cream stick roof shakes (3 shingled courses × 12 per side).'
     ],
     tips: [
-      'Paint the interior cave ceiling slightly darker than the outside rock so the warm LEDs create dramatic chiaroscuro depth later.'
+      'Start shingling the roof cheeks at the lower outer eave and overlap upward toward the loft deck just like real cedar shakes!'
     ],
-    safety: 'Even though putty seals the thermocol, still NEVER use aerosol spray cans — always use water-based acrylics.',
-    glue: 'None (acrylic base + wash)',
-    dryTime: '30 min',
-    add: [],
+    safety: 'Verify flat loft deck height sits right at h = 14.0 in so the Kneeling Angel (4.5 in) tops out at 18.5 in (< 24 in limit).',
+    glue: 'Fevicol SH + Hot glue tack',
+    dryTime: '20 min',
+    add: ['sanctuary_loft_roof'],
     remove: [],
-    paint: [
-      { group: 'grotto_carved', stage: 16 },
-      { group: 'terrain_l1_carved', stage: 16 },
-      { group: 'terrain_l2_carved', stage: 16 },
-      { group: 'terrain_steps', stage: 16 }
+    paint: [],
+    overlay: [
+      { from: [9.5, 14.0, 12.5], to: [16.5, 14.0, 12.5], label: 'Angel Loft Deck 7.0 × 6.5 in @ h = 14.0"' },
+      { from: [5.7, 12.4, 9.0], to: [9.6, 14.0, 9.0], label: 'Shingled Roof Cheeks (72 ICS)' }
     ],
-    overlay: [],
-    camera: { pos: [14, 12, -12], target: [14, 6, 12] },
+    camera: { pos: [17, 19, -14], target: [13, 12, 12] },
     materialsUsed: [
-      { mat: 'acrylic_paints', qty: 'Yellow Ochre, Burnt Umber, Black, White' }
+      { mat: 'sq6_sticks', qty: '8 × 3.6", 4 × 6.8", 2 × 7.8"' },
+      { mat: 'ics_sticks', qty: '114 sticks (loft deck + shakes)' }
     ]
   },
   {
     id: 17,
-    phase: 'Grotto',
-    title: 'Dry-Brush Cream Highlights on Grotto & Terraces',
-    time: '25 min',
+    phase: 'Sanctuary',
+    title: 'Lay Timber Barn Plank Floor & Stain Sanctuary Walnut',
+    time: '35 min',
     instructions: [
-      'Mix a pale warm limestone cream (White + Yellow Ochre + hint of Raw Sienna). Load a dry, stiff old brush, then wipe 90% of the paint off onto paper towel.',
-      'Lightly flick the almost-dry brush horizontally across rock ridges, cave mouth edges, terrace cliffs, and stone steps so raised textures pop vividly.',
-      'Paint the shepherd meadow mound earth brown so it is ready for moss in Step 41.'
+      'Brush warm walnut wood wash (Burnt Umber + drop of Black, 1:3 with water) evenly across the entire assembled wooden Sanctuary frame, shiplap plank walls, arches, Angel Loft, and roof shakes, wiping lightly so wood grain glows.',
+      'Glue 45 pre-stained 4.1 in ice-cream stick floorboards inside the sill perimeter (x = 6.7–19.3 in, z = 9.4–16.3 in) in 3 neat columns × 15 rows.',
+      'Check that the finished Sanctuary lifts cleanly off and slides smoothly back onto the two base locating pegs!'
     ],
     tips: [
-      'Two super-light dry-brush passes look infinitely more realistic than one heavy streaky pass.'
+      'Leaving subtle tonal variation between ice-cream stick planks makes the shiplap walls and shakes look genuinely handcrafted.'
     ],
-    safety: 'Keep dry-brushed paint off the MDF base if possible, or touch up edges later.',
-    glue: 'None (dry-brush finish)',
-    dryTime: '20 min',
-    add: [],
+    safety: 'Let walnut stain dry fully before resting the front lean-to stable rafters against the sanctuary portal.',
+    glue: 'Fevicol SH (floorboards) + Acrylic walnut wash',
+    dryTime: '35 min',
+    add: ['sanctuary_floor_finish'],
     remove: [],
     paint: [
-      { group: 'grotto_carved', stage: 17 },
-      { group: 'terrain_l1_carved', stage: 17 },
-      { group: 'terrain_l2_carved', stage: 17 },
-      { group: 'terrain_steps', stage: 17 },
-      { group: 'terrain_meadow', stage: 17 }
+      { group: 'sanctuary_base_posts', stage: 17 },
+      { group: 'sanctuary_rails_braces', stage: 17 },
+      { group: 'sanctuary_plank_walls', stage: 17 },
+      { group: 'sanctuary_arch_ribs', stage: 17 },
+      { group: 'sanctuary_loft_roof', stage: 17 }
     ],
-    overlay: [],
-    camera: { pos: [17, 13, -13], target: [17, 6, 12] },
-    materialsUsed: [{ mat: 'acrylic_paints', qty: 'White + Raw Sienna highlights' }]
+    overlay: [
+      { from: [6.7, 0.2, 12], to: [19.3, 0.2, 12], label: 'Walnut Barn Plank Floor (45 ICS)' }
+    ],
+    camera: { pos: [14, 15, -18], target: [13, 6.5, 12] },
+    materialsUsed: [
+      { mat: 'ics_sticks', qty: '45 stained floor planks' },
+      { mat: 'acrylic_paints', qty: 'Burnt Umber + Black wood wash' }
+    ]
   },
 
   // ======================== BACKDROP (18-22) ========================
@@ -698,11 +712,11 @@ export const STEPS = [
     time: '20 min',
     instructions: [
       'Build a second 14 in (35.6 cm) staggered-splice beam (8+6 & 6+8) for the rear ledger.',
-      'Seat it horizontally across the upper front rock face of the grotto at h = 13.0 in, z = 9.0 in (x = 6.0–20.0 in). Notch or hot-glue two small wooden support cleats into the rock face underneath.',
-      'Glue the two 4.5 in (11.4 cm) side tie beams horizontally at h = 10.6 in from the outer front posts (x = 6.5 and 19.5 in) back to the grotto wall (z = 9.0 in).'
+      'Seat it horizontally across the front timber frame of the Wooden Sanctuary at h = 13.0 in, z = 9.0 in (x = 6.0–20.0 in), resting on two tiny glued wood support cleats on the sanctuary front truss.',
+      'Glue the two 4.5 in (11.4 cm) side tie beams horizontally at h = 10.6 in from the outer front posts (x = 6.5 and 19.5 in) back to the wooden sanctuary corner posts (z = 9.0 in).'
     ],
     tips: [
-      'Resting the ledger on rock cleats (rather than gluing permanently into the cave) lets the entire stable frame lift off from the grotto for storage!'
+      'Resting the ledger on wood cleats (rather than gluing permanently to the portal frame) lets the entire stable frame lift off from the sanctuary for storage!'
     ],
     safety: 'Use a spirit level (or measure 13.0 in up from the base on both ends) so the roof pitch stays true.',
     glue: 'Fevicol SH + Hot glue',
@@ -852,7 +866,7 @@ export const STEPS = [
     time: '15 min',
     instructions: [
       'Twist a thick 15 in (38 cm) cylindrical bundle of straw and lash it every 2.5 in with loops of natural jute twine.',
-      'Hot-glue this ridge cap along the upper junction (x = 5.6–20.4 in, z = 9.0 in, h = 13.7 in) where roof meets limestone grotto.',
+      'Hot-glue this ridge cap along the upper junction (x = 5.6–20.4 in, z = 9.0 in, h = 13.7 in) where the lean-to roof meets the wooden sanctuary clerestory.',
       'Tuck 7–8 thin real tree twigs subtly along the eave corners and gable edges for rustic texture.'
     ],
     tips: [
@@ -1025,12 +1039,12 @@ export const STEPS = [
   {
     id: 37,
     phase: 'Lighting',
-    title: 'Route Rear Wire Channels & String A (Grotto Warm Glow)',
+    title: 'Route Rear Wire Slot & String A (Sanctuary Warm Glow)',
     time: '25 min',
     instructions: [
-      'Switch to Night Preview! Feed copper-wire LED String A (2 m, warm white) up through the vertical melted groove at the back of the grotto and tack tiny bends along the inner cave ceiling arch (hidden behind the front rock lip).',
-      'Lead the tail cable down the back channel and neatly along the base slot channel (z = 17.25 in) toward the back-right power corner.',
-      'Plug String A into your 5 V USB adapter to confirm warm ambient glow washes downward inside the grotto without bare bulbs glaring at viewers.'
+      'Switch to Night Preview! Feed copper-wire LED String A (2 m, warm white) neatly behind the rear ice-cream stick shiplap wall (z = 16.95 in) and tack tiny bends just behind the front wooden arch rib (h = 9.7 in) so light washes downward across the timber vault.',
+      'Lead the tail cable down the back wall slot and neatly along the base slot channel (z = 17.25 in) toward the back-right power corner.',
+      'Plug String A into your 5 V USB adapter to confirm warm ambient glow fills the sanctuary and escapes softly through both lattice side windows.'
     ],
     tips: [
       'Keep hot glue beads strictly on the insulated wire or space tiny drops of masking tape/putty painted stone-colored to conceal wires.'
@@ -1042,7 +1056,7 @@ export const STEPS = [
     remove: [],
     paint: [],
     overlay: [
-      { from: [8.2, 3.5, 9.7], to: [17.8, 3.5, 9.7], label: 'String A tucked inside cave arch' }
+      { from: [8.2, 3.5, 9.7], to: [17.8, 3.5, 9.7], label: 'String A tucked behind sanctuary arch' }
     ],
     camera: { pos: [13, 9, -8], target: [13, 5.5, 11] },
     night: true,
@@ -1190,6 +1204,12 @@ export const STEPS = [
     remove: [],
     paint: [
       { group: 'base_mdf', stage: 42 },
+      { group: 'sanctuary_base_posts', stage: 42 },
+      { group: 'sanctuary_rails_braces', stage: 42 },
+      { group: 'sanctuary_plank_walls', stage: 42 },
+      { group: 'sanctuary_arch_ribs', stage: 42 },
+      { group: 'sanctuary_loft_roof', stage: 42 },
+      { group: 'sanctuary_floor_finish', stage: 42 },
       { group: 'stable_posts', stage: 42 },
       { group: 'stable_header', stage: 42 },
       { group: 'stable_ledger', stage: 42 },
@@ -1235,24 +1255,24 @@ export const STEPS = [
   {
     id: 44,
     phase: 'Idols',
-    title: 'Position Ox & Donkey Inside the Cave Vault',
+    title: 'Position Ox & Donkey on Sanctuary Plank Floor',
     time: '5 min',
     instructions: [
-      'Place the Ox (5.2 in long × 3.5 in tall) on the left cave floor at (9.6 in, 11.4 in), gazing gently toward the manger.',
-      'Place the Donkey (4.8 in long × 4.4 in tall) on the right cave floor at (16.4 in, 11.4 in), also angled toward Baby Jesus.',
-      'Check that String A’s warm ceiling light illuminates both animals naturally from above without casting harsh shadows over Mary or Joseph.'
+      'Place the Ox (5.2 in long × 3.5 in tall) on the left barn plank floor at (9.6 in, 11.4 in), gazing gently toward the manger.',
+      'Place the Donkey (4.8 in long × 4.4 in tall) on the right barn plank floor at (16.4 in, 11.4 in), also angled toward Baby Jesus.',
+      'Check that String A’s warm arch light illuminates both animals naturally from above without casting harsh shadows over Mary or Joseph.'
     ],
     tips: [
-      'Setting the ox and donkey inside the cave gives real depth compared to crowding them at the front fence.'
+      'Setting the ox and donkey inside the wooden sanctuary gives real architectural depth compared to crowding them at the front fence.'
     ],
-    safety: 'Avoid bumping the copper ceiling LED wire when placing taller animal ears inside the cave.',
+    safety: 'Avoid bumping the copper arch LED wire when placing taller animal ears inside the sanctuary.',
     glue: 'None (free-standing)',
     dryTime: '0 min',
     add: ['idol_stable_animals'],
     remove: [],
     paint: [],
     overlay: [
-      { from: [9.6, 3.6, 11.4], to: [16.4, 4.5, 11.4], label: 'Ox & Donkey inside cave (z = 11.4")' }
+      { from: [9.6, 3.6, 11.4], to: [16.4, 4.5, 11.4], label: 'Ox & Donkey inside sanctuary (z = 11.4")' }
     ],
     camera: { pos: [13, 7, -2], target: [13, 3, 11] },
     materialsUsed: []
@@ -1309,10 +1329,10 @@ export const STEPS = [
   {
     id: 47,
     phase: 'Idols',
-    title: 'Place Kneeling Grotto Angel & Suspend Gloria Angel',
+    title: 'Place Kneeling Loft Angel & Suspend Gloria Angel',
     time: '15 min',
     instructions: [
-      'Seat the kneeling angel (4.5 in tall) on the flat limestone crown atop the grotto at (13 in, h = 14 in, z = 12 in), reaching h = 18.5 in.',
+      'Seat the kneeling angel (4.5 in tall) on the flat wooden Angel Loft deck atop the Sanctuary at (13 in, h = 14 in, z = 12 in), reaching h = 18.5 in.',
       'Tie a loop of invisible clear nylon fishing line (0.5 mm) around the flat-backed hanging Gloria angel and suspend it from a tiny hook/pin at the top edge of the left backdrop panel at (x = 4.5 in, h = 14.5–20.5 in, z = 16.8 in) overlooking the shepherds.',
       'Confirm both angels sit comfortably below the 24 in (61 cm) height limit.'
     ],
@@ -1338,9 +1358,9 @@ export const STEPS = [
     title: 'Final Twilight Reveal & Modular Storage Guide',
     time: '10 min',
     instructions: [
-      'Dim the room lights, switch on the 5 V USB adapter, and step back to admire your complete Bethlehem Grotto-Stable Crib — warm limestone, thatched shelter, starry skyline, and glowing lantern!',
+      'Dim the room lights, switch on the 5 V USB adapter, and step back to admire your complete Wooden Bethlehem Sanctuary Crib — handcrafted timber arches, shingled Angel Loft, lattice windows, thatched lean-to shelter, and glowing lantern!',
       'Envelope Check: 34.0 in (W) × 18.0 in (D) × 22.0 in (Max H) — fits your table and clears wall frames cleanly.',
-      'Post-Christmas Modular Storage: (1) Pack idols in bubble wrap; (2) Unplug String A & lift the sculpted Grotto straight up off its two locating pegs; (3) Lift the Stable frame+roof module off its rock cleats; (4) Slide the two Sunboard Backdrop panels flat out of the slot rails!'
+      'Post-Christmas Modular Storage: (1) Pack idols in bubble wrap; (2) Unplug String A & lift the all-wood Sanctuary straight up off its two locating pegs; (3) Lift the front Stable frame+roof module off its cleats; (4) Slide the two Sunboard Backdrop panels flat out of the slot rails!'
     ],
     tips: [
       'Use the Exploded View toggle above anytime to inspect how the 4 modular assemblies separate cleanly for year-round storage.'

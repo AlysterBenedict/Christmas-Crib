@@ -34,10 +34,10 @@ export function buildLightingParts() {
 
   // Step 37: Wire Channel Routing + String A (Grotto ceiling arch, 10 LEDs + 2 PointLights)
   const stringAGrp = new THREE.Group();
-  // Routing cable from back of grotto across rear channel to right hub
+  // Routing cable from back of wooden sanctuary rear wall (z=16.95) across base slot to right hub
   const channelPts = [
-    [13.0, 9.0, 16.8],
-    [13.0, 1.0, 16.8],
+    [13.0, 9.0, 16.95],
+    [13.0, 1.0, 16.95],
     [13.5, 0.3, 17.25],
     [22.0, 0.3, 17.25],
     [32.8, 0.6, 17.3]
@@ -65,8 +65,8 @@ export function buildLightingParts() {
       group: 'light_channels_a',
       step: 37,
       object3D: stringAGrp,
-      label: 'Wire Channel + String A (Grotto Warm Glow)',
-      dimsText: '10 copper-wire warm-white LEDs tucked inside cave arch + rear channel',
+      label: 'Wire Channel + String A (Sanctuary Warm Glow)',
+      dimsText: '10 copper-wire warm-white LEDs tucked behind front arch + rear wall slot',
       explode: [0, 1.5, 1.0]
     })
   );

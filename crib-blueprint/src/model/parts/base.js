@@ -85,7 +85,7 @@ export function buildBaseParts() {
     })
   );
 
-  // Step 7: Grotto locating pegs at (9, 13) and (17, 13), 1.5 in tall
+  // Step 7: Sanctuary locating pegs at (9, 13) and (17, 13), 1.5 in tall
   const pegsGrp = new THREE.Group();
   for (const px of [9, 17]) {
     const peg = makeMesh(new THREE.BoxGeometry(STOCK.sq6.w, 1.5, STOCK.sq6.w), 'woodRaw');
@@ -98,8 +98,8 @@ export function buildBaseParts() {
       group: 'base_grotto_pegs',
       step: 7,
       object3D: pegsGrp,
-      cut: { stock: 'sq6', length: 1.5, qty: 2, use: 'Grotto modular locating pegs' },
-      label: 'Grotto Modular Locating Pegs',
+      cut: { stock: 'sq6', length: 1.5, qty: 2, use: 'Wooden sanctuary modular locating pegs' },
+      label: 'Wooden Sanctuary Modular Locating Pegs',
       dimsText: '2 × 1.5 in tall at (9", 13") & (17", 13")',
       explode: [0, 2.0, 0]
     })
