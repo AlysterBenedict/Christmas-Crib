@@ -217,8 +217,8 @@ export function buildIdolsParts() {
   // Step 45: 3 Shepherds + 4 Sheep
   const shepGrp = new THREE.Group();
   const shepherds = [
-    { x: 2.2, h: 0.65, z: 8.8, ht: 6.4, staff: true, lamb: false, robe: 'robeShepherd' },
-    { x: 4.4, h: 0.22, z: 8.5, ht: 6.2, staff: false, lamb: true, robe: 'robeJoseph' },
+    { x: 2.2, h: 0.75, z: 8.8, ht: 6.4, staff: true, lamb: false, robe: 'robeShepherd' },
+    { x: 4.2, h: 0.75, z: 8.6, ht: 6.2, staff: false, lamb: true, robe: 'robeJoseph' },
     { x: 5.9, h: 0.0, z: 7.3, ht: 6.5, staff: true, lamb: false, robe: 'robeEmerald' }
   ];
   for (const s of shepherds) {

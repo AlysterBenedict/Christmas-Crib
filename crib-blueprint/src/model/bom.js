@@ -92,16 +92,16 @@ export function computeBOM(parts, steps) {
   const catalog = [
     // Structure & Timber
     {
-      id: 'mdf_board',
+      id: 'base_mat',
       category: 'Structure & Timber',
-      name: '12 mm MDF Base Board',
-      spec: '34 × 18 × 0.47 in (86.4 × 45.7 × 1.2 cm), pre-cut',
-      qty: 1,
-      unit: 'board',
-      minPrice: 350,
-      maxPrice: 450,
-      shop: 'Plywood / Timber Shop',
-      notes: 'Ask the plywood shop to machine-cut exact 34 × 18 in edges.'
+      name: 'Heavy Mount-Board / 5 mm Sunboard Base Mat',
+      spec: '2 sheets (20 × 30 in) cut to twin 17 × 18 in panels (34 × 18 × 0.20 in)',
+      qty: 2,
+      unit: 'sheets',
+      minPrice: 80,
+      maxPrice: 160,
+      shop: 'Stationery / Craft Shop',
+      notes: 'Tape the two 17 × 18 in halves on the underside with masking tape — folds flat for storage, no plywood shop needed.'
     },
     {
       id: 'sq6_sticks',
@@ -140,58 +140,10 @@ export function computeBOM(parts, steps) {
       notes: 'Sun-dry and brush clean before gluing to eaves and firewood bundle.'
     },
 
-    // Rock, Foam & Terrain
-    {
-      id: 'thermocol',
-      category: 'Rock, Foam & Terrain',
-      name: 'Thermocol (EPS) Sheets — 1 inch thick',
-      spec: 'Standard 1 m × 0.5 m × 25 mm (1 in) high-density sheets',
-      qty: 2,
-      unit: 'sheets',
-      minPrice: 120,
-      maxPrice: 180,
-      shop: 'Stationery / Packaging Shop',
-      notes: 'Only for low 1–2 in stepped ground terraces & meadow mound; main crib structure is 100% wood.'
-    },
-    {
-      id: 'wall_putty',
-      category: 'Rock, Foam & Terrain',
-      name: 'White Acrylic Wall Putty',
-      spec: 'Birla White / Asian Paints 1 kg pouch (used ~150 g)',
-      qty: 1,
-      unit: 'kg pack',
-      minPrice: 80,
-      maxPrice: 95,
-      shop: 'Hardware / Paint Shop',
-      notes: 'Creates hard textured rock finish over low ground terraces.'
-    },
-    {
-      id: 'pop',
-      category: 'Rock, Foam & Terrain',
-      name: 'Plaster of Paris (POP)',
-      spec: '1 kg bag (optional ~50 g mixed into putty for rock grit)',
-      qty: 1,
-      unit: 'kg pack',
-      minPrice: 45,
-      maxPrice: 60,
-      shop: 'Hardware / Craft Shop',
-      notes: 'Optional pinch mixed into putty for sharp ground terrace edges.'
-    },
-    {
-      id: 'newspaper',
-      category: 'Rock, Foam & Terrain',
-      name: 'Old Newspaper (Papier-Mâché)',
-      spec: '2 double sheets torn into 1–2 in strips',
-      qty: 2,
-      unit: 'sheets',
-      minPrice: 0,
-      maxPrice: 0,
-      shop: 'Free / Home',
-      notes: 'Seals ground terrace foam from paint.'
-    },
+    // Hardware & Misc (Zero Foam / Zero Putty)
     {
       id: 'cardboard_tube',
-      category: 'Rock, Foam & Terrain',
+      category: 'Structure & Timber',
       name: 'Rigid Cardboard Tube Core',
       spec: 'Ø2.5 in × 2.5 in cut section (foil/cling roll)',
       qty: 1,
@@ -213,19 +165,7 @@ export function computeBOM(parts, steps) {
       minPrice: 160,
       maxPrice: 240,
       shop: 'Stationery / Signage Shop',
-      notes: 'Stiff, lightweight and modular for slot insertion.'
-    },
-    {
-      id: 'mount_board',
-      category: 'Backdrop & Foliage',
-      name: 'Black / Dark Mount Board',
-      spec: '20 × 30 in sheets (hills, Bethlehem skyline, Star)',
-      qty: 2,
-      unit: 'sheets',
-      minPrice: 70,
-      maxPrice: 90,
-      shop: 'Stationery / Craft Shop',
-      notes: 'Easy to fold crisp flat-roofed Bethlehem house boxes.'
+      notes: 'Save the leftover 8 × 20 in offcuts (and base mat offcuts) for Judean hills, skyline, and Star.'
     },
     {
       id: 'green_cardstock',
@@ -263,7 +203,7 @@ export function computeBOM(parts, steps) {
       minPrice: 320,
       maxPrice: 400,
       shop: 'Craft / Stationery Shop',
-      notes: 'Fevicryl / Camel acrylic colours (water-based, thermocol safe).'
+      notes: 'Fevicryl / Camel acrylic colours (water-based, sunboard & wood safe).'
     },
     {
       id: 'brushes',
@@ -313,7 +253,7 @@ export function computeBOM(parts, steps) {
       minPrice: 85,
       maxPrice: 100,
       shop: 'Stationery / Craft Shop',
-      notes: '100% safe for thermocol, papier-mâché, sand & moss.'
+      notes: '100% safe for sunboard, mount board, wood, sand & moss.'
     },
     {
       id: 'fevicol_sh',
@@ -325,7 +265,7 @@ export function computeBOM(parts, steps) {
       minPrice: 110,
       maxPrice: 135,
       shop: 'Hardware / Plywood Shop',
-      notes: 'Superior permanent structural bond for laminated timber beams & MDF.'
+      notes: 'Superior permanent structural bond for laminated timber beams & base mat.'
     },
     {
       id: 'masking_tape',
@@ -373,19 +313,7 @@ export function computeBOM(parts, steps) {
       minPrice: 20,
       maxPrice: 30,
       shop: 'Hardware Shop',
-      notes: 'Smooths MDF edges and squared stick cuts.'
-    },
-    {
-      id: 'bamboo_skewers',
-      category: 'Adhesives & Hardware',
-      name: 'Bamboo Skewers / Toothpicks',
-      spec: 'Pack of 50 wooden skewers (3 mm)',
-      qty: 1,
-      unit: 'pack',
-      minPrice: 25,
-      maxPrice: 35,
-      shop: 'Grocery / Craft Shop',
-      notes: 'Internal pins locking stacked thermocol dome layers.'
+      notes: 'Smooths base mat edges and squared stick cuts.'
     },
 
     // Natural & Scenic Decor
@@ -504,12 +432,11 @@ export function computeBOM(parts, steps) {
 
   const tools = [
     { name: 'Hot Glue Gun + Ceramic Rest Tile', desc: 'Fast structural tacking, thatch rows, wire channels & stone beads.' },
-    { name: 'Snap-Off Utility Craft Knife + Extra Blades', desc: 'Clean thermocol carving, sunboard & mount-board cutting.' },
+    { name: 'Snap-Off Utility Craft Knife + Extra Blades', desc: 'Clean sunboard & cardstock cutting and stick trimming.' },
     { name: 'Steel Ruler (12 in & 24 in) + Cutting Mat', desc: 'Accurate layout grid & straight-edge knife scoring.' },
     { name: 'Junior Hacksaw', desc: 'Square, splinter-free cuts on 6 mm sticks & cardboard well drum.' },
     { name: 'Scissors (Craft + Heavy)', desc: 'Trimming thatch bundles, butter paper, cardstock palm fronds & twine.' },
     { name: 'Clothespins / Binder Clips (6–8)', desc: 'Clamping laminated doubled posts and 14 in spliced beams while Fevicol SH dries.' },
-    { name: 'Putty Knife / Old Spoon + Mixing Bowl', desc: 'Mixing and stippling wall putty + POP stone skin.' },
     { name: 'Kitchen Tea Strainer', desc: 'Sifting fine desert sand to true miniature scale.' }
   ];
 

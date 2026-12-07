@@ -77,7 +77,7 @@ export function buildBackdropParts() {
       group: 'backdrop_hills',
       step: 20,
       object3D: hillsMesh,
-      label: 'Judean Hills Mount-Board Relief',
+      label: 'Judean Hills Sunboard-Offcut Relief',
       dimsText: '33.6 w × up to 7.9 h in, 0.4 in relief spacer',
       explode: [0, 1.5, -2.0]
     })
@@ -124,7 +124,7 @@ export function buildBackdropParts() {
       step: 21,
       object3D: townGrp,
       label: 'Bethlehem Town Forced-Perspective Skyline',
-      dimsText: '7 mount-board flat-roof houses (x 22–33.6", h 3.2–9.3")',
+      dimsText: '7 cardboard / offcut flat-roof houses (x 22–33.6", h 3.2–9.3")',
       explode: [0, 1.5, -1.2]
     })
   );

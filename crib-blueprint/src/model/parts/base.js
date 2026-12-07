@@ -1,26 +1,32 @@
 import * as THREE from 'three';
-import { P, TABLE_W, TABLE_D, MDF_THICK, STOCK } from '../units.js';
+import { P, TABLE_W, TABLE_D, BASE_THICK, STOCK } from '../units.js';
 import { makeMesh, makePart } from './partHelper.js';
 
 export function buildBaseParts() {
   const parts = [];
 
-  // Step 4: 12 mm MDF Base Board (34 x 18 x 0.47, top at h = 0)
-  const mdfMesh = makeMesh(new THREE.BoxGeometry(TABLE_W, MDF_THICK, TABLE_D), 'mdf', true, true);
-  mdfMesh.position.copy(P(TABLE_W * 0.5, -MDF_THICK * 0.5, TABLE_D * 0.5));
+  // Step 4: Heavy Mount-Board / 5 mm Sunboard Base Mat (twin 17 x 18 x 0.20 in panels, top at h = 0)
+  const baseGrp = new THREE.Group();
+  const halfW = TABLE_W * 0.5 - 0.02;
+  const leftMat = makeMesh(new THREE.BoxGeometry(halfW, BASE_THICK, TABLE_D), 'sunboardRaw', true, true);
+  leftMat.position.copy(P(TABLE_W * 0.25, -BASE_THICK * 0.5, TABLE_D * 0.5));
+  const rightMat = makeMesh(new THREE.BoxGeometry(halfW, BASE_THICK, TABLE_D), 'sunboardRaw', true, true);
+  rightMat.position.copy(P(TABLE_W * 0.75, -BASE_THICK * 0.5, TABLE_D * 0.5));
+  baseGrp.add(leftMat, rightMat);
+
   parts.push(
     makePart({
       id: 'base_mdf',
       group: 'base_mdf',
       step: 4,
-      object3D: mdfMesh,
+      object3D: baseGrp,
       stages: [
-        { step: 4, matKey: 'mdf' },
+        { step: 4, matKey: 'sunboardRaw' },
         { step: 6, matKey: 'earthBase' },
         { step: 42, matKey: 'earthWeathered' }
       ],
-      label: '12 mm MDF Base Board',
-      dimsText: '34 × 18 × 0.47 in (86.4 × 45.7 × 1.2 cm)',
+      label: 'Mount-Board / Sunboard Base Mat (Twin 17 × 18 in)',
+      dimsText: '34 × 18 × 0.20 in (86.4 × 45.7 × 0.5 cm)',
       explode: [0, -1.5, 0]
     })
   );

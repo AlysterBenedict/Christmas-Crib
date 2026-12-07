@@ -3,7 +3,8 @@ import * as THREE from 'three';
 export const TABLE_W = 34;
 export const TABLE_D = 18;
 export const MAX_H = 24;
-export const MDF_THICK = 0.47; // 12 mm
+export const BASE_THICK = 0.20; // 5 mm sunboard / heavy mount-board mat
+export const MDF_THICK = BASE_THICK;
 
 export const STOCK = {
   sq6: {

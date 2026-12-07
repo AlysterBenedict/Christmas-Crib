@@ -205,11 +205,11 @@ export function buildPropsParts() {
     })
   );
 
-  // Step 35: 2 Date Palm Trees on Terrace L2 (h_ground = 2.0) positioned safely in front of backdrop
+  // Step 35: 2 Date Palm Trees (Palm #1 on Terrace L2 left of Inn, Palm #2 on Terrace L1)
   // Staggered: cores -> jute trunk -> fronds
   const palmSpecs = [
-    { x: 30.2, z: 13.8, baseH: 2.0, trunkH: 10.8, leanX: -0.4, leanZ: -0.6, frondLen: 2.3 },
-    { x: 27.2, z: 14.2, baseH: 2.0, trunkH: 9.6, leanX: 0.3, leanZ: -0.5, frondLen: 2.1 }
+    { x: 27.4, z: 14.0, baseH: 2.0, trunkH: 10.8, leanX: -0.4, leanZ: -0.5, frondLen: 2.1 },
+    { x: 24.4, z: 14.4, baseH: 1.0, trunkH: 9.8, leanX: 0.2, leanZ: -0.5, frondLen: 2.0 }
   ];
 
   const palmCoresGrp = new THREE.Group();
@@ -263,7 +263,7 @@ export function buildPropsParts() {
       object3D: palmCoresGrp,
       cut: { stock: 'sq6', length: 11.5, qty: 2, use: 'Palm tree wooden trunk cores' },
       label: 'Date Palm Trunk Cores (2 × 11.5 in)',
-      dimsText: 'Terrace L2 at (32", 15.5") & (28.5", 16")',
+      dimsText: 'Terrace L2 at (27.4", 14.0") & Terrace L1 at (24.4", 14.4")',
       explode: [2.5, 2.0, -2.0],
       staggerOrder: 0
     })

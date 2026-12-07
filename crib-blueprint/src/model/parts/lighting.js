@@ -132,6 +132,12 @@ export function buildLightingParts() {
     stringCGrp.add(sl);
   }
 
+  // Miniature Inn warm window LED bead inside (32.0, 5.9, 13.1)
+  const innLed = makeMesh(new THREE.SphereGeometry(0.14, 8, 8), 'ledBulbOn', false, false);
+  innLed.position.copy(P(32.0, 5.9, 13.1));
+  innLed.userData.isLed = true;
+  stringCGrp.add(innLed);
+
   // USB Hub / 4-port splitter + exit cable behind right backdrop
   const hubBox = makeMesh(new THREE.BoxGeometry(1.4, 0.55, 0.5), 'usbHub');
   hubBox.position.copy(P(33.1, 0.7, 17.65));

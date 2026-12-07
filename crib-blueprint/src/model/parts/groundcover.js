@@ -32,13 +32,13 @@ export function buildGroundCoverParts() {
     pathGrp.add(disc);
   }
 
-  // Secondary sand spur onto Terrace L1 steps (x=22.4, z=6.2..10.5)
+  // Secondary sand spur onto Courtyard L1 wooden steps (x=23.8, z=6.2..10.6)
   const spurCoords = [
-    [22.4, 0.05, 6.2, 0.9],
-    [22.4, 0.48, 8.3, 0.85],
-    [22.45, 0.88, 8.9, 0.85],
-    [23.2, 1.04, 10.6, 1.1],
-    [25.2, 1.04, 11.4, 1.1]
+    [23.8, 0.05, 6.4, 0.9],
+    [23.8, 0.48, 8.0, 0.85],
+    [23.8, 0.92, 8.8, 0.85],
+    [24.4, 1.04, 10.4, 1.1],
+    [26.0, 1.04, 11.2, 1.1]
   ];
   for (const [sx, sh, sz, sr] of spurCoords) {
     const pad = makeMesh(new THREE.CylinderGeometry(sr, sr, 0.07, 10), 'sand', false, true);
@@ -85,15 +85,15 @@ export function buildGroundCoverParts() {
   // Step 41: Moss Patches, Stable Floor Hay & Scattered Cliff Pebbles
   const floraGrp = new THREE.Group();
 
-  // Moss pads on meadow mound, well surround, and terrace edges
+  // Moss pads on flat Shepherd Overlook deck, well surround, and courtyard deck edges
   const mossSpots = [
-    { x: 2.75, h: 0.71, z: 9.0, rx: 1.9, rz: 1.55, ry: 0.14 },
+    { x: 2.8, h: 0.75, z: 9.1, rx: 1.85, rz: 1.5, ry: 0.06 },
     { x: 1.8, h: 0.06, z: 14.5, rx: 1.3, rz: 1.2, ry: 0.08 },
     { x: 4.5, h: 0.06, z: 12.2, rx: 1.1, rz: 0.9, ry: 0.08 },
     { x: 3.4, h: 0.05, z: 3.4, rx: 2.2, rz: 2.0, ry: 0.05 }, // inside sheep pen grass
-    { x: 24.5, h: 1.03, z: 10.2, rx: 2.4, rz: 1.1, ry: 0.06 },
-    { x: 29.8, h: 1.03, z: 11.2, rx: 2.6, rz: 1.3, ry: 0.06 },
-    { x: 30.2, h: 2.03, z: 15.2, rx: 3.0, rz: 1.6, ry: 0.07 }
+    { x: 25.2, h: 1.03, z: 10.6, rx: 2.1, rz: 1.0, ry: 0.05 },
+    { x: 29.8, h: 1.03, z: 10.6, rx: 2.2, rz: 1.1, ry: 0.05 },
+    { x: 27.4, h: 2.03, z: 14.0, rx: 1.6, rz: 1.3, ry: 0.05 }
   ];
   for (const ms of mossSpots) {
     const mGeo = new THREE.SphereGeometry(1, 14, 8, 0, Math.PI * 2, 0, Math.PI * 0.5);
@@ -120,21 +120,21 @@ export function buildGroundCoverParts() {
   hayInst.instanceMatrix.needsUpdate = true;
   floraGrp.add(hayInst);
 
-  // Cliff-base pebbles
+  // Timber deck & well-base pebbles (clear of Hay-Awning posts)
   const cliffPebbleGeo = new THREE.DodecahedronGeometry(0.24, 0);
-  const cliffPebbles = new THREE.InstancedMesh(cliffPebbleGeo, getBaseMaterial('limestoneFinal'), 38);
+  const cliffPebbles = new THREE.InstancedMesh(cliffPebbleGeo, getBaseMaterial('limestoneFinal'), 34);
   cliffPebbles.castShadow = true;
   cliffPebbles.receiveShadow = true;
   const cliffZones = [
-    [5.3, 9.2], [5.8, 11.2], [5.4, 13.8], [20.5, 9.4], [20.9, 12.0],
-    [21.3, 8.6], [24.5, 8.6], [27.5, 8.7], [30.5, 8.7], [25.6, 12.6], [28.8, 12.6], [3.8, 11.4]
+    [5.3, 9.2], [5.8, 11.2], [5.4, 13.8], [22.6, 8.7], [25.6, 8.6],
+    [27.8, 8.7], [30.8, 8.7], [26.0, 11.9], [28.6, 11.9], [3.8, 11.4]
   ];
-  for (let i = 0; i < 38; i++) {
+  for (let i = 0; i < 34; i++) {
     const cz = cliffZones[i % cliffZones.length];
-    const hOff = cz[1] > 12.2 && cz[0] > 24 ? 1.06 : 0.08;
-    dummy.position.copy(P(cz[0] + (rng() - 0.5) * 0.9, hOff, cz[1] + (rng() - 0.5) * 0.6));
+    const hOff = cz[1] > 11.5 && cz[0] > 25 ? 1.06 : 0.08;
+    dummy.position.copy(P(cz[0] + (rng() - 0.5) * 0.8, hOff, cz[1] + (rng() - 0.5) * 0.45));
     dummy.rotation.set(rng() * 3, rng() * 3, rng() * 3);
-    dummy.scale.set(0.6 + rng() * 0.9, 0.4 + rng() * 0.4, 0.6 + rng() * 0.8);
+    dummy.scale.set(0.6 + rng() * 0.8, 0.4 + rng() * 0.4, 0.6 + rng() * 0.7);
     dummy.updateMatrix();
     cliffPebbles.setMatrixAt(i, dummy.matrix);
   }

@@ -1,6 +1,6 @@
 # Wooden Bethlehem Sanctuary Crib — 3D Blueprint & Build Studio
 
-An interactive, single-file offline Three.js blueprint and step-by-step assembly guide tailored for a **34 × 18 in** display table (max height **24 in**) where the entire main sanctuary, arched ribs, Angel Loft, plank walls, lean-to stable, and fence are built purely from craft-grade **6 mm × 12 in** square wooden sticks and **4.5 × 0.4 in** ice-cream sticks (with just 2 small thermocol sheets for stepped ground terrain).
+An interactive, single-file offline Three.js blueprint and step-by-step assembly guide tailored for a **34 × 18 in** display table (max height **24 in**) where the entire crib—stepped wooden courtyard decks, Miniature Bethlehem Inn with pergola & backlit window, Side Hay-Awning, arched timber Sanctuary, Angel Loft, lean-to stable, and fence—is built **100% zero-foam** purely from craft-grade **6 mm × 12 in** square wooden sticks and **4.5 × 0.4 in** ice-cream sticks.
 
 ## Quick Start (Offline)
 Double-click **`crib-blueprint.html`** in the parent folder — it opens directly in Chrome, Edge, or Firefox with zero internet or server required.

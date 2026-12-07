@@ -1,7 +1,7 @@
 export const PHASES = [
   { id: 'Prep', label: 'Prep & Cutting', color: '#60a5fa', steps: [1, 3] },
-  { id: 'Base', label: 'Base Board', color: '#a78bfa', steps: [4, 7] },
-  { id: 'Terrain', label: 'Ground Terrain', color: '#34d399', steps: [8, 11] },
+  { id: 'Base', label: 'Base Mat', color: '#a78bfa', steps: [4, 7] },
+  { id: 'Terrain', label: 'Timber Terraces', color: '#34d399', steps: [8, 11] },
   { id: 'Sanctuary', label: 'Wood Sanctuary', color: '#fbbf24', steps: [12, 17] },
   { id: 'Backdrop', label: 'Twilight Backdrop', color: '#818cf8', steps: [18, 22] },
   { id: 'Stable', label: 'Timber & Thatch Stable', color: '#f97316', steps: [23, 31] },
@@ -19,12 +19,12 @@ export const STEPS = [
     title: 'Gather Materials, Tools & Clear Workbench',
     time: '30 min',
     instructions: [
-      'Unpack all materials listed on the Materials Dashboard: 12 mm MDF board (34 × 18 in / 86.4 × 45.7 cm), 6 mm × 12 in square wooden craft sticks, 550+ standard ice-cream sticks, 2 × 1-inch thermocol sheets (ground terraces only), sunboard, mount board, adhesives, paints, and 5 V USB LED strings.',
+      'Unpack all materials listed on the Materials Dashboard: twin 17 × 18 in mount-board / sunboard base mat sheets (34 × 18 in total), 6 mm × 12 in square wooden craft sticks, 750+ standard ice-cream sticks, sky sunboard, adhesives, acrylic paints, natural decor, and 5 V USB LED strings (100% zero-foam & zero-plywood craft build!).',
       'Set up a flat workbench next to your 34 × 18 in display table with a cutting mat, steel ruler, junior hacksaw, sharp snap-off craft knife, sandpaper (120 & 220 grit), and hot glue gun.',
       'Group your Nativity idols nearby and verify your tallest standing figure is ~6.5 in (16.5 cm) so doorway clearances stay generous.'
     ],
     tips: [
-      'Spread old newspaper on the floor/table before cutting thermocol or sanding wood.',
+      'Spread old newspaper on the floor/table before sawing or sanding wooden sticks.',
       'Check all 3 USB LED strings with your 5 V adapter before gluing anything in place.'
     ],
     safety: 'Keep sharp snap-off blades retracted when not cutting, and always rest the hot glue gun on its stand or a ceramic tile.',
@@ -39,8 +39,8 @@ export const STEPS = [
     camera: { pos: [45, 16, -8], target: [45, 2, 7] },
     materialsUsed: [
       { mat: 'sq6_sticks', qty: 'All square craft sticks' },
-      { mat: 'ics_sticks', qty: '550–600 ice-cream sticks' },
-      { mat: 'thermocol', qty: '2 sheets (terrain terraces only)' }
+      { mat: 'ics_sticks', qty: '750–800 ice-cream sticks' },
+      { mat: 'base_mat', qty: '2 sheets (cut to twin 17 × 18 in base mat)' }
     ]
   },
   {
@@ -49,7 +49,7 @@ export const STEPS = [
     title: 'Cut Square Craft Sticks Per Cut List',
     time: '35 min',
     instructions: [
-      'Measure with a steel ruler and pencil-mark all 6 mm square craft sticks per the Cut List: full 12.0 in sanctuary posts (×10), 10.5 in stable posts (×8), 8.0 in & 5.0/6.0 in beam splices, 7.7 in side rails/sills (×6), 6.5–6.8 in rafters & loft joists, 4.5 in braces/ties, 3.0–3.6 in knee braces & loft rafters, 2.2–2.5 in arch chords, plus slot rails and 1.5 in pegs.',
+      'Measure with a steel ruler and pencil-mark all 6 mm square craft sticks per the Cut List: full 12.0 in sanctuary posts (×10), 10.5 in stable posts (×8), 8.0 / 7.4 / 6.2 / 5.0 in terrace cribbing & wall plates, 6.4 in Inn posts, 4.9 in awning posts, 4.4 in shepherd overlook curbs, plus braces, rafters, slot rails, and 1.5 in pegs.',
       'Score each mark with a craft knife or saw cleanly using the junior hacksaw so ends sit square.',
       'Lightly sand cut ends with 220-grit sandpaper and bundle identical lengths with rubber bands or masking tape.'
     ],
@@ -107,19 +107,19 @@ export const STEPS = [
   {
     id: 4,
     phase: 'Base',
-    title: 'Place & Seal 12 mm MDF Base Board',
+    title: 'Cut, Hinge & Seal Twin 17 × 18 in Base Mat',
     time: '20 min',
     instructions: [
-      'Clear the workbench and place the 34 × 18 in (86.4 × 45.7 cm), 12 mm (0.47 in) thick MDF base board squarely onto your display table.',
-      'Sand all 4 cut edges lightly with 120-grit sandpaper to knock off sharp splinters.',
-      'Seal the top and edges with a thin coat of diluted Fevicol MR (1:1 with water) so later water-based paints will not swell the MDF.'
+      'Trim two 20 × 30 in heavy mount-board or 5 mm sunboard sheets down to twin 17 × 18 in (43.2 × 45.7 cm) panels, forming a seamless 34 × 18 × 0.20 in (86.4 × 45.7 × 0.5 cm) base mat.',
+      'Lay the two halves edge-to-edge on your display table and tape the underside center seam with masking tape so the mat hinges flat for compact storage after Christmas.',
+      'Seal the top face lightly with diluted Fevicol MR (1:1 with water) so later acrylic earth paint and sand glue bond cleanly without warping.'
     ],
     tips: [
-      'Check that the board sits flat without rocking; stick thin felt or rubber pads under corners if your table is polished.'
+      'Stick tiny pieces of masking tape or Blu-Tack under the four corners so the lightweight base mat never slides on a smooth tabletop.'
     ],
-    safety: 'Wear a simple dust mask or wipe dust with a damp cloth after sanding MDF.',
-    glue: 'Diluted Fevicol MR (sealer coat)',
-    dryTime: '30 min',
+    safety: 'Keep your craft knife vertical against a steel ruler when trimming the twin 17 × 18 in mat halves.',
+    glue: 'Masking tape (underside hinge) + diluted Fevicol MR sealer',
+    dryTime: '20 min',
     add: ['base_mdf'],
     remove: ['wb_kit', 'wb_cut_bundles', 'wb_stained_ics'],
     paint: [],
@@ -129,8 +129,9 @@ export const STEPS = [
     ],
     camera: { pos: [17, 22, -24], target: [17, 0, 9] },
     materialsUsed: [
-      { mat: 'mdf_board', qty: '1 board (34 × 18 × 0.47 in)' },
-      { mat: 'fevicol_mr', qty: '2 tbsp diluted' }
+      { mat: 'base_mat', qty: '2 sheets trimmed to 17 × 18 in' },
+      { mat: 'masking_tape', qty: 'Underside center hinge' },
+      { mat: 'fevicol_mr', qty: '2 tbsp diluted sealer' }
     ]
   },
   {
@@ -139,8 +140,8 @@ export const STEPS = [
     title: 'Mark Full 2-Inch Layout Grid & Zone Footprints',
     time: '25 min',
     instructions: [
-      'Measure from the front-left corner (0, 0) and draw a light 2-inch (5.1 cm) reference grid across the board with pencil or chalk.',
-      'Outline the exact footprints: Backdrop slot along z = 17.5 in (44.5 cm); Wood Sanctuary footprint x = 6.5–19.5 in, z = 9–16.7 in; Stable front posts along z = 4.5 in (x = 6.5, 11.2, 15.8, 19.5 in); Terrace L1 x = 21–34 in, z = 9–18 in; Terrace L2 x = 26–34 in, z = 13–18 in; Sheep Pen x = 0.75–6 in, z = 1–6 in; Well center at (2.5, 12 in).',
+      'Measure from the front-left corner (0, 0) and draw a light 2-inch (5.1 cm) reference grid across the base mat with pencil or chalk.',
+      'Outline the exact footprints: Backdrop slot along z = 17.5 in; Wood Sanctuary x = 6.5–19.5 in, z = 9–16.7 in; Hay-Awning x = 19.7–22.3 in; Stable posts z = 4.5 in (x = 6.5, 11.2, 15.8, 19.5 in); Courtyard L1 x = 22.4–33.6 in, z = 9–16.4 in; Inn + Palms L2 x = 25.6–33.6 in, z = 12.2–16.4 in; Sheep Pen x = 0.75–6 in, z = 1–6 in; Shepherd Deck x = 0.6–5.0 in, z = 7.2–11.0 in; Well center (2.5, 12 in).',
       'Mark the two wooden sanctuary locating-peg centers clearly at (9 in, 13 in) and (17 in, 13 in).'
     ],
     tips: [
@@ -158,7 +159,7 @@ export const STEPS = [
       { from: [0, 0.2, 17.5], to: [34, 0.2, 17.5], label: 'Backdrop slot z = 17.5"' }
     ],
     camera: { pos: [17, 26, -12], target: [17, 0, 9] },
-    materialsUsed: [{ mat: 'mdf_board', qty: 'Marked board' }]
+    materialsUsed: [{ mat: 'base_mat', qty: 'Marked twin-panel mat' }]
   },
   {
     id: 6,
@@ -166,7 +167,7 @@ export const STEPS = [
     title: 'Paint Base Board Earth Brown',
     time: '25 min',
     instructions: [
-      'Coat the entire top surface and all 4 visible edges of the MDF board with warm earth-brown acrylic (Burnt Umber mixed with a touch of Yellow Ochre).',
+      'Coat the entire top surface and all 4 edges of the base mat with warm earth-brown acrylic (Burnt Umber mixed with a touch of Yellow Ochre).',
       'Leave tiny unpainted pencil ticks at the edge margins (or tape tiny masking-tape flags at x = 5, 6, 9, 17, 21, 26 and z = 4.5, 9, 17.5 in) so you can still locate your layout lines after painting!',
       'Let the earth coat dry completely so it acts as a seamless ground beneath sand, moss and stone.'
     ],
@@ -194,7 +195,7 @@ export const STEPS = [
     title: 'Glue Backdrop Slot Rails & Sanctuary Locating Pegs',
     time: '20 min',
     instructions: [
-      'Glue the front backdrop slot rail (12 + 12 + 10 in = 34 in / 86.4 cm) along z = 17.25 in using Fevicol SH (wood-to-MDF).',
+      'Glue the front backdrop slot rail (12 + 12 + 10 in = 34 in / 86.4 cm) along z = 17.25 in using Fevicol SH (wood-to-mat).',
       'Place a spare offcut of 0.2 in sunboard against the front rail as a temporary spacer, then glue the parallel back rail along z = 17.75 in to lock in an exact 0.25 in slot channel. Remove the spacer immediately.',
       'Glue the two 1.5 in (3.8 cm) unstained locating pegs upright at (9 in, 13 in) and (17 in, 13 in) with hot glue reinforced by a bead of Fevicol SH around the base.'
     ],
@@ -214,122 +215,133 @@ export const STEPS = [
     camera: { pos: [17, 16, -8], target: [17, 1, 14] },
     materialsUsed: [
       { mat: 'sq6_sticks', qty: '4 × 12", 2 × 10", 2 × 1.5"' },
-      { mat: 'fevicol_sh', qty: 'Wood-to-MDF joints' }
+      { mat: 'fevicol_sh', qty: 'Wood-to-mat joints' }
     ]
   },
 
-  // ======================== TERRAIN (8-11) ========================
+  // ======================== TIMBER TERRACES & INN (8-11) ========================
   {
     id: 8,
     phase: 'Terrain',
-    title: 'Cut & Glue Terrace Level 1 Thermocol Slab',
-    time: '15 min',
+    title: 'Build Lower Courtyard Timber Cribbing & Plank Deck (1.0 in)',
+    time: '35 min',
     instructions: [
-      'Cut a 13 × 8.2 in (33 × 20.8 cm) rectangle from 1-inch thermocol sheet (leaving z = 17.2–18 in clear at the back so the backdrop slot stays unobstructed!).',
-      'Position it on the right rear corner covering x = 21–34 in, z = 9–17.2 in.',
-      'Bond firmly to the painted MDF board using Fevicol MR or low-temperature hot glue.'
+      'Assemble a 11.2 × 7.4 in (28.4 × 18.8 cm) perimeter cribbing frame from 3 stacked tiers of 6 mm square sticks (6.2 + 5.0 in spliced front/back, 7.4 in sides) covering x = 22.4–33.6 in, z = 9.0–16.4 in (leaving z = 16.4–18 in clear for the backdrop slot & skyline).',
+      'Glue 5 transverse 7.4 in joists across the top of the cribbing at x = 22.4, 25.2, 28.0, 30.8, and 33.6 in.',
+      'Deck the top flush to h = 1.0 in using 48 trimmed 3.7 in ice-cream stick planks (3 columns × 16 rows), plus 5 horizontal retaining skirt sticks along the exposed front and left edges.'
     ],
     tips: [
-      'Use a brand-new sharp snap-off blade held at a shallow angle for clean thermocol cuts with minimal crumbs.'
+      'Build the cribbing frame flat on your workbench, then glue its underside squarely onto the painted base mat with Fevicol SH.'
     ],
-    safety: 'NEVER use solvent-based adhesives (like Fevibond or superglue) on thermocol — they melt the foam instantly.',
-    glue: 'Fevicol MR or Low-temp Hot Glue',
-    dryTime: '15 min',
+    safety: 'Keep back edge behind z = 16.4 in so the sunboard backdrop and mount-board hills fit cleanly.',
+    glue: 'Fevicol SH + Hot glue tack',
+    dryTime: '20 min',
     add: ['terrain_l1'],
     remove: [],
     paint: [],
     overlay: [
-      { from: [21, 1.1, 9], to: [34, 1.1, 9], label: 'Terrace L1: 13 in (33 cm) wide × 1 in high' }
+      { from: [22.4, 1.1, 9.0], to: [33.6, 1.1, 9.0], label: 'Courtyard L1: 11.2 × 7.4 × 1.0 in' }
     ],
-    camera: { pos: [28, 12, -8], target: [27.5, 1, 13] },
+    camera: { pos: [28, 13, -9], target: [28, 1, 13] },
     materialsUsed: [
-      { mat: 'thermocol', qty: '1 slab (13 × 8.2 × 1 in)' },
-      { mat: 'fevicol_mr', qty: 'Base bonding' }
+      { mat: 'sq6_sticks', qty: '6 × 6.2", 6 × 5.0", 11 × 7.4"' },
+      { mat: 'ics_sticks', qty: '53 trimmed planks' }
     ]
   },
   {
     id: 9,
     phase: 'Terrain',
-    title: 'Add Terrace Level 2 Upper Palm Plateau',
-    time: '12 min',
+    title: 'Stack Upper Palm/Inn Deck (+1.0 in) & Build 2 Box-Steps',
+    time: '30 min',
     instructions: [
-      'Cut an 8 × 4.2 in (20.3 × 10.7 cm) slab from 1-inch thermocol.',
-      'Stack and bond it on the back-right corner atop Level 1, covering x = 26–34 in, z = 13–17.2 in, raising total height here to 2.0 in (5.1 cm).',
-      'Use bamboo toothpicks pushed vertically through both slabs like dowels for extra shear strength.'
+      'Stack a second 8.0 × 4.2 in (20.3 × 10.7 cm) timber cribbing platform atop Courtyard L1 at x = 25.6–33.6 in, z = 12.2–16.4 in (bringing total height to 2.0 in / 5.1 cm), decked with 20 ice-cream stick planks + 3 edge trim sticks.',
+      'Build two wooden box-steps (2.4 in wide, rising 0.45 in per step) from 1.5 in square-stick stringer cleats and 6 ice-cream stick treads.',
+      'Glue the box-steps cleanly against the front of Courtyard L1 at x = 22.6–25.0 in, z = 7.6–9.1 in.'
     ],
     tips: [
-      'Keep the back edge clean at z = 17.2 in so the sunboard sky panels drop smoothly into the slot.'
+      'Check that the Upper Deck sits completely level so the Miniature Bethlehem Inn and Palm Tree #1 stand plumb.'
     ],
-    safety: 'Avoid pushing toothpicks all the way down into fingers underneath.',
-    glue: 'Fevicol MR + toothpicks',
-    dryTime: '15 min',
-    add: ['terrain_l2'],
+    safety: 'Allow Fevicol SH 15 minutes to grip before mounting the Inn frame on top.',
+    glue: 'Fevicol SH + Hot glue tack',
+    dryTime: '20 min',
+    add: ['terrain_l2', 'terrain_steps'],
     remove: [],
     paint: [],
     overlay: [
-      { from: [26, 2.1, 13], to: [34, 2.1, 13], label: 'Terrace L2: 8 × 4.2 in, +2 in (5.1 cm) high' }
+      { from: [25.6, 2.1, 12.2], to: [33.6, 2.1, 12.2], label: 'Upper Deck L2: 8.0 × 4.2 in (+2")' },
+      { from: [22.6, 0.9, 8.3], to: [25.0, 0.9, 8.3], label: '2 Wooden Box-Steps' }
     ],
-    camera: { pos: [29, 11, -6], target: [29, 1.5, 14] },
-    materialsUsed: [{ mat: 'thermocol', qty: '1 slab (8 × 4.2 × 1 in)' }]
+    camera: { pos: [28, 12, -8], target: [27, 1.5, 12] },
+    materialsUsed: [
+      { mat: 'sq6_sticks', qty: '6 × 8.0", 11 × 4.2", 4 × 1.5"' },
+      { mat: 'ics_sticks', qty: '29 sticks (deck + steps)' }
+    ]
   },
   {
     id: 10,
     phase: 'Terrain',
-    title: 'Carve Stepped Limestone Cliffs & Two Path Steps',
-    time: '25 min',
+    title: 'Build Miniature Bethlehem Inn (Pergola + Window) & Hay-Awning',
+    time: '45 min',
     instructions: [
-      'With your craft knife held angled, shave irregular rock facets along the front (z = 9 in) and left (x = 21 in) edges of Terrace L1 and the front cliff of Terrace L2 (z = 13 in).',
-      'Carve two small thermocol steps (0.45 in and 0.85 in high, ~2.2 in wide) tucked against the front-left corner of L1 around x = 21.2–23.6 in, z = 7.6–9.2 in.',
-      'Lightly score horizontal strata lines into the cliff faces so they match Judean limestone.'
+      'On Terrace L2 (x = 29.4–33.4 in, z = 12.8–16.0 in, h = 2.0–8.8 in), frame the Miniature Bethlehem Inn using four 6.4 in square-stick corner posts, wall plates, flat plank roof, and a cantilevered front timber pergola supported by two 4.2 in front posts.',
+      'Clad all 4 Inn walls with ~65 trimmed ice-cream stick shiplap planks, framing a recessed closed plank door on the left and a 1.2 × 1.4 in upper window backed with translucent butter paper (lights up warmly in Step 39!).',
+      'On the ground floor beside the Sanctuary’s right wall (x = 19.7–22.3 in, z = 9.2–13.2 in, h = 0–5.8 in — safely below the Sanctuary window), build the Side Hay-Awning from two 4.9 in outer posts, 3 sloped rafters, 9 ice-cream stick roof planks, and tuck a golden hay bale underneath.'
     ],
     tips: [
-      'Keep a small vacuum or dustpan nearby — static thermocol beads stick everywhere unless brushed gently into a bag.'
+      'Leave the bottom or back of the Inn window box accessible from behind so you can slip 1 LED bead from String C inside in Step 39.'
     ],
-    safety: 'Always slice away from your supporting hand when sculpting foam facets.',
-    glue: 'Fevicol MR (for the 2 rock steps)',
-    dryTime: '15 min',
-    add: ['terrain_l1_carved', 'terrain_l2_carved', 'terrain_steps'],
-    remove: ['terrain_l1', 'terrain_l2'],
+    safety: 'Keep the Side Hay-Awning ledger at h = 5.7 in so it clears the Sanctuary’s h = 6.2–9.3 in right lattice window.',
+    glue: 'Fevicol SH + Hot glue tack',
+    dryTime: '20 min',
+    add: ['terrain_inn', 'terrain_hay_awning'],
+    remove: [],
     paint: [],
     overlay: [
-      { from: [21.2, 0.9, 8.3], to: [23.6, 0.9, 8.3], label: '2 rock steps to L1' }
+      { from: [29.4, 8.9, 12.8], to: [33.4, 8.9, 12.8], label: 'Bethlehem Inn 4.0 × 3.2 × 6.8 in' },
+      { from: [19.7, 5.8, 11.2], to: [22.3, 5.0, 11.2], label: 'Side Hay-Awning (h < 5.8")' }
     ],
-    camera: { pos: [26, 9, -6], target: [26, 1, 11] },
-    materialsUsed: [{ mat: 'thermocol', qty: 'Offcuts for 2 steps' }]
+    camera: { pos: [26, 12, -8], target: [26, 4.5, 13] },
+    materialsUsed: [
+      { mat: 'sq6_sticks', qty: 'Inn frame + pergola + awning sticks' },
+      { mat: 'ics_sticks', qty: '74 sticks (Inn walls + awning roof)' },
+      { mat: 'butter_paper', qty: '1.2 × 1.4 in backlit window pane' },
+      { mat: 'dry_grass', qty: 'Tucked hay bale' }
+    ]
   },
   {
     id: 11,
     phase: 'Terrain',
-    title: 'Shape Meadow Mound, Seal & Paint Stepped Terrain',
-    time: '40 min (plus drying)',
+    title: 'Build Shepherd Overlook Deck (0.75 in) & Stain Terraces Walnut',
+    time: '35 min',
     instructions: [
-      'Cut a 4.5 × 4 in (11.4 × 10.2 cm) oval piece of 1-inch thermocol, bevel smoothly down to a 0.75 in (1.9 cm) hillock, and glue at x = 0.5–5.0 in, z = 7.0–11.0 in.',
-      'Cover only the low carved terraces, rock steps, and meadow mound with 1–2 layers of newspaper papier-mâché (diluted Fevicol MR) and a thin wall-putty skin so the ground landscaping sets rock-hard.',
-      'Once dry, paint the terrace cliffs and steps with limestone wash + cream dry-brush highlights, and paint the meadow mound earth brown ready for moss.'
+      'Assemble the Left Shepherd Overlook Timber Deck at x = 0.6–5.0 in, z = 7.2–11.0 in: stack 3 tiers of 6 mm square-stick curbs (4.4 × 3.8 × 0.75 in total) with two internal joists, top flat with 18 trimmed 2.2 in ice-cream sticks, and add 1 front wooden step facing the sheep pen.',
+      'Glue the flat-top deck cleanly onto the earth-brown base mat behind the sheep pen.',
+      'Brush warm walnut wood wash (Burnt Umber + drop of Black, 1:3 with water) across all wood terraces, box-steps, the Miniature Bethlehem Inn, Side Hay-Awning, and Shepherd Overlook Deck so they dry to rich aged timber!'
     ],
     tips: [
-      'Finishing all ground terrain right now keeps the main wooden sanctuary build clean and smudge-free!'
+      'A flat timber overlook deck keeps Shepherds #1 and #2 completely level and steady with zero wobble.'
     ],
-    safety: 'Keep water-based acrylics and putty strictly on the ground terraces — never use solvent sprays on foam.',
-    glue: 'Fevicol MR + thin Wall Putty skin',
-    dryTime: '2–3 hrs',
+    safety: 'Keep water-based walnut wash off the translucent butter-paper Inn window.',
+    glue: 'Fevicol SH + Acrylic walnut wash',
+    dryTime: '30 min',
     add: ['terrain_meadow'],
     remove: [],
     paint: [
-      { group: 'terrain_l1_carved', stage: 11 },
-      { group: 'terrain_l2_carved', stage: 11 },
+      { group: 'terrain_l1', stage: 11 },
+      { group: 'terrain_l2', stage: 11 },
       { group: 'terrain_steps', stage: 11 },
+      { group: 'terrain_inn', stage: 11 },
+      { group: 'terrain_hay_awning', stage: 11 },
       { group: 'terrain_meadow', stage: 11 }
     ],
     overlay: [
-      { from: [0.5, 0.8, 9], to: [5.0, 0.8, 9], label: 'Meadow mound 4.5 × 4 × 0.75 in' }
+      { from: [0.6, 0.8, 9], to: [5.0, 0.8, 9], label: 'Shepherd Deck 4.4 × 3.8 × 0.75 in' }
     ],
-    camera: { pos: [14, 13, -10], target: [15, 1.5, 11] },
+    camera: { pos: [14, 15, -14], target: [16, 2.5, 11] },
     materialsUsed: [
-      { mat: 'thermocol', qty: '1 oval (4.5 × 4 × 0.75 in)' },
-      { mat: 'newspaper', qty: '2 sheets papier-mâché' },
-      { mat: 'wall_putty', qty: '~150 g terrain skin' },
-      { mat: 'acrylic_paints', qty: 'Limestone & earth tones' }
+      { mat: 'sq6_sticks', qty: '14 curb & joist pieces' },
+      { mat: 'ics_sticks', qty: '20 planks (deck + step)' },
+      { mat: 'acrylic_paints', qty: 'Burnt Umber + Black wood wash' }
     ]
   },
 
@@ -340,7 +352,7 @@ export const STEPS = [
     title: 'Assemble Modular Sill Frame & 8 Vertical Posts (12 in)',
     time: '35 min',
     instructions: [
-      'Build the 13.0 × 7.7 in (33.0 × 19.6 cm) rectangular bottom sill frame on wax paper using 8.0 + 5.0 in spliced front/rear sticks (x = 6.5–19.5 in, z = 9.0 & 16.7 in) and 7.7 in side rails. Add two 4.1 in cross-ties with snug wooden socket collars slipping around the locating pegs at (9, 13) and (17, 13) — do NOT glue to the MDF board!',
+      'Build the 13.0 × 7.7 in (33.0 × 19.6 cm) rectangular bottom sill frame on wax paper using 8.0 + 5.0 in spliced front/rear sticks (x = 6.5–19.5 in, z = 9.0 & 16.7 in) and 7.7 in side rails. Add two 4.1 in cross-ties with snug wooden socket collars slipping around the locating pegs at (9, 13) and (17, 13) — do NOT glue to the base mat!',
       'Erect the 8 full-length 12.0 in (30.5 cm) vertical square posts (doubling the two front corner posts at x = 6.5 and 19.5 in, z = 9.0 in; placing mid-side posts at z = 12.85 in; and 4 rear posts at x = 6.5, 10.8, 15.2, 19.5 in, z = 16.7 in).',
       'Tack joints quickly with tiny hot-glue dots while Fevicol SH locks the timber-to-timber bond.'
     ],
@@ -567,12 +579,12 @@ export const STEPS = [
   {
     id: 20,
     phase: 'Backdrop',
-    title: 'Add Mount-Board Judean Hills Relief Layer',
+    title: 'Add Sunboard-Offcut Judean Hills Relief Layer',
     time: '25 min',
     instructions: [
-      'Cut two undulating hill silhouettes from black/dark mount board spanning 33.6 in across and rising 4.2 to 7.9 in high.',
+      'Cut two undulating hill silhouettes spanning 33.6 in across and rising 4.2 to 7.9 in high from your two leftover 8 × 20 in sunboard offcuts (saved from trimming the sky panels in Step 18).',
       'Paint them smoky twilight purple-brown (#3b2c40) so they recede naturally into the distance.',
-      'Glue 0.4 in (1 cm) thick small thermocol or sunboard spacer blocks behind the hills and mount them 0.4 in forward of the sky panels (at z ≈ 17.1 in).'
+      'Glue 0.4 in (1 cm) thick small sunboard spacer blocks behind the hills and mount them 0.4 in forward of the sky panels (at z ≈ 17.1 in).'
     ],
     tips: [
       'Keeping the 0.4 in relief gap creates authentic parallax shadows and gives room to tuck String C horizon LEDs behind later.'
@@ -588,7 +600,7 @@ export const STEPS = [
     ],
     camera: { pos: [17, 12, -16], target: [17, 5, 16] },
     materialsUsed: [
-      { mat: 'mount_board', qty: '1 sheet' },
+      { mat: 'sunboard', qty: 'Leftover 8 × 20 in offcuts' },
       { mat: 'hot_glue', qty: '2 sticks' }
     ]
   },
@@ -598,7 +610,7 @@ export const STEPS = [
     title: 'Build Forced-Perspective Bethlehem Town Skyline',
     time: '35 min',
     instructions: [
-      'From mount board or cardstock, fold/assemble 7 tiny flat-roofed box houses (1.2–1.9 in wide, 3.0–4.8 in tall, 0.45 in deep) with thin parapet roof rims.',
+      'From leftover base/sunboard offcuts or free thin packaging/cereal-box cardboard, fold/assemble 7 tiny flat-roofed box houses (1.2–1.9 in wide, 3.0–4.8 in tall, 0.45 in deep) with thin parapet roof rims.',
       'Cut two tiny rectangular window openings per house and back them with translucent yellow butter paper so LED light shines through later.',
       'Mount the village on the right side (x = 22–33.6 in, h = 3.2–9.3 in) perched on the hill ridge, spaced 0.8 in forward of the sky panel (z ≈ 16.7 in).'
     ],
@@ -616,7 +628,7 @@ export const STEPS = [
     ],
     camera: { pos: [27, 9, -6], target: [28, 5.5, 16] },
     materialsUsed: [
-      { mat: 'mount_board', qty: '1 sheet' },
+      { mat: 'sunboard', qty: 'Offcuts or free thin cardboard' },
       { mat: 'butter_paper', qty: 'Window backing scraps' }
     ]
   },
@@ -626,7 +638,7 @@ export const STEPS = [
     title: 'Craft & Mount the Star of Bethlehem',
     time: '20 min',
     instructions: [
-      'Cut a dramatic 4-point star from heavy mount board or double cardstock: 4 in (10.2 cm) horizontal span with an elongated 3.6 in lower comet ray pointing straight down toward the grotto.',
+      'Cut a dramatic 4-point star from a small leftover sunboard offcut: 4 in (10.2 cm) horizontal span with an elongated 3.6 in lower comet ray pointing straight down toward the sanctuary.',
       'Poke 3 tiny 3 mm pinholes near the star center (ready for Step 39 LEDs), then wrap/paint in antique metallic gold.',
       'Mount on a 0.3 in spacer at x = 13 in, h = 19.6 in, z = 17.2 in (top tip reaches 21.8 in — well within the 24 in limit).'
     ],
@@ -645,7 +657,7 @@ export const STEPS = [
     ],
     camera: { pos: [13, 19, -4], target: [13, 19, 17] },
     materialsUsed: [
-      { mat: 'mount_board', qty: 'Scraps + gold acrylic/foil' }
+      { mat: 'sunboard', qty: 'Small offcut + gold paint' }
     ]
   },
 
@@ -664,7 +676,7 @@ export const STEPS = [
       'Using a dab of hot glue on the bottom end while Fevicol SH sets holds posts upright hands-free in 10 seconds.',
       'Verify with a square that all 4 posts stand strictly plumb at 90°.'
     ],
-    safety: 'If choosing the modular lift-off stable option, rest posts on tiny pin holes or a removable sill rather than permanently flooding the MDF with Fevicol.',
+    safety: 'If choosing the modular lift-off stable option, rest posts on tiny pin holes or a removable sill rather than permanently flooding the base mat with Fevicol.',
     glue: 'Fevicol SH (post lamination) + Hot glue tack',
     dryTime: '15 min',
     add: ['stable_posts'],
@@ -951,7 +963,7 @@ export const STEPS = [
     time: '35 min',
     instructions: [
       'Cut a heavy cardboard tube (foil/cling-film roll core) Ø2.5 in × 2.4 in tall (6.3 × 6.1 cm). Paint inside black/blue and glue a dark glossy water disc at h = 1.6 in.',
-      'Clad the outside with 3 staggered courses of small flat pebbles or carved putty/thermocol stones painted like limestone.',
+      'Clad the outside with 3 staggered courses of small flat pebbles or scrap stone-painted wooden blocks.',
       'Glue two 4.5 in uprights, a 3.5 in crossbar, miniature pitched thatch roof, wrapped jute rope, and a painted bottle-cap bucket. Place at (x = 2.5 in, z = 12 in).'
     ],
     tips: [
@@ -980,7 +992,7 @@ export const STEPS = [
     title: 'Craft 2 Date Palm Trees on Terrace Level 2',
     time: '35 min',
     instructions: [
-      'Take two ~11.5 in square stick cores (or slightly heat-bent/spliced pieces) and glue sturdy base tabs so they stand upright on Terrace L2 (h = 2.0 in) at (30.2 in, 13.8 in) and (27.2 in, 14.2 in), well clear of the sky panels.',
+      'Take two ~11.5 in square stick cores (or slightly heat-bent/spliced pieces) and glue sturdy base tabs so Palm #1 stands upright on Terrace L2 (h = 2.0 in) beside the Inn at (27.4 in, 14.0 in) and Palm #2 stands on Courtyard L1 (h = 1.0 in) at (24.4 in, 14.4 in).',
       'Wrap jute rope tightly from bottom to top in a bumpy spiral (securing every 1.5 in with hot glue) to create characteristic scaled palm trunks.',
       'Cut 7 green cardstock fronds (4.2 in long) per tree, snip angled leaf fringes along both edges, curl them downward over a pencil, and hot-glue them into a lush crown.'
     ],
@@ -994,10 +1006,10 @@ export const STEPS = [
     remove: [],
     paint: [],
     overlay: [
-      { from: [32, 2.0, 15.5], to: [32, 13.5, 15.5], label: 'Palm #1 (~11.5" above L2)' },
-      { from: [28.5, 2.0, 16], to: [28.5, 12.2, 16], label: 'Palm #2' }
+      { from: [27.4, 2.0, 14.0], to: [27.4, 12.8, 14.0], label: 'Palm #1 (on L2 beside Inn)' },
+      { from: [24.4, 1.0, 14.4], to: [24.4, 10.8, 14.4], label: 'Palm #2 (on L1)' }
     ],
-    camera: { pos: [26, 15, -3], target: [30, 8, 15.5] },
+    camera: { pos: [26, 15, -3], target: [26, 8, 14] },
     materialsUsed: [
       { mat: 'sq6_sticks', qty: '2 × 11.5 in cores' },
       { mat: 'jute_rope', qty: '4 m trunk wrap' },
@@ -1100,19 +1112,22 @@ export const STEPS = [
     title: 'Mount String C (Skyline & Star LEDs) + 5V USB Hub',
     time: '25 min',
     instructions: [
-      'Tuck the lower half of String C behind the Bethlehem town boxes (z ≈ 17.05 in) so warm light glows through the butter-paper windows and washes the distant Judean hills.',
+      'Tuck the lower half of String C behind the Bethlehem town boxes (z ≈ 17.05 in) so warm light glows through the butter-paper windows, and slip 1 LED bead from String C inside the Miniature Bethlehem Inn so its butter-paper window glows warmly!',
       'Route the final 3 LEDs up behind the backdrop seam and poke them cleanly through the 3 pinholes in the Star of Bethlehem.',
       'Connect Strings A, B, and C into a compact 4-port 5 V USB hub tucked invisibly behind the right backdrop corner at (33.1 in, 17.65 in), routing one single USB cable neatly off the back-right toward your wall socket.'
     ],
     tips: [
       'Leave enough slack on String A’s plug so you can unplug and lift the modular grotto out easily after Christmas!'
     ],
-    safety: 'Use a certified 5 V 2 A phone charger adapter; never pinch the USB cable tightly under the MDF board.',
+    safety: 'Use a certified 5 V 2 A phone charger adapter; never pinch the USB cable tightly under the base mat.',
     glue: 'Hot glue + Velcro strip for hub',
     dryTime: '5 min',
     add: ['light_c_hub'],
     remove: [],
-    paint: [{ group: 'backdrop_star', stage: 39 }],
+    paint: [
+      { group: 'backdrop_star', stage: 39 },
+      { group: 'terrain_inn', stage: 39 }
+    ],
     overlay: [
       { from: [13, 19.6, 17.1], to: [13, 19.6, 17.1], label: '3 Star LEDs' },
       { from: [33.1, 0.7, 17.6], to: [33.1, 0.7, 17.6], label: '5V USB Hub (Rear Right)' }
@@ -1162,7 +1177,7 @@ export const STEPS = [
     time: '30 min',
     instructions: [
       'Coat the shepherd meadow mound, sheep-pen floor, well surround, and front edges of Terraces L1/L2 with Fevicol MR and press artificial moss / green sawdust clumps firmly in place.',
-      'Glue small clusters of river pebbles into the junctions where limestone cliffs meet the earth base and around the well footing.',
+      'Glue small clusters of river pebbles along the wooden courtyard deck edges, box-steps, and around the well footing.',
       'Scatter ~200 fine snipped dry-hay straws (0.5–1 in long) across the stable floor around the manger.'
     ],
     tips: [
@@ -1204,6 +1219,12 @@ export const STEPS = [
     remove: [],
     paint: [
       { group: 'base_mdf', stage: 42 },
+      { group: 'terrain_l1', stage: 42 },
+      { group: 'terrain_l2', stage: 42 },
+      { group: 'terrain_steps', stage: 42 },
+      { group: 'terrain_inn', stage: 42 },
+      { group: 'terrain_hay_awning', stage: 42 },
+      { group: 'terrain_meadow', stage: 42 },
       { group: 'sanctuary_base_posts', stage: 42 },
       { group: 'sanctuary_rails_braces', stage: 42 },
       { group: 'sanctuary_plank_walls', stage: 42 },

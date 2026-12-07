@@ -1,6 +1,6 @@
 # Wooden Bethlehem Sanctuary Crib — 3D Blueprint & Build Studio
 
-An interactive, single-file offline Three.js blueprint and step-by-step assembly guide for building a period-realistic Nativity crib sized for a **34 x 18 in** display table (maximum height **24 in**). The entire main crib structure, arched timber frame, Angel Loft, shiplap walls, lean-to stable, and props are constructed purely from **6 mm x 12 in** wooden sticks and **4.5 x 0.4 in** ice-cream sticks.
+An interactive, single-file offline Three.js blueprint and step-by-step assembly guide for building a period-realistic Nativity crib sized for a **34 x 18 in** display table (maximum height **24 in**). The entire crib—including stepped wooden courtyard terraces, a Miniature Bethlehem Inn with pergola and backlit window, Side Hay-Awning, arched Sanctuary, Angel Loft, lean-to stable, and props—is constructed **100% zero-foam** purely from **6 mm x 12 in** wooden sticks and **4.5 x 0.4 in** ice-cream sticks.
 
 ## Quick Start
 
@@ -9,7 +9,7 @@ Double-click **`crib-blueprint.html`** in the repository root to open the 3D Blu
 ## Features
 
 - **3D Step-by-Step Assembly (`#/assembly`)**
-  - **48 visual build steps** across 10 phases (Prep, Base Board, Ground Terrain, Wood Sanctuary, Twilight Backdrop, Timber & Thatch Stable, Props & Foliage, 5V LED Lighting, Ground & Weathering, and Nativity Idols).
+  - **48 visual build steps** across 10 phases (Prep, Base Mat, Timber Terraces, Wood Sanctuary, Twilight Backdrop, Timber & Thatch Stable, Props & Foliage, 5V LED Lighting, Ground & Weathering, and Nativity Idols).
   - **Controls:** **Next step**, **Prev**, **Play** (auto-advance), range slider, and clickable phase ticks (`Left`/`Right`, `Home`/`End`, `Space` keyboard shortcuts).
   - **3D Viewport:** Left-drag to orbit, right-drag to pan, scroll to zoom, and hover or click any part to inspect its dimensions and build step.
   - **Toolbar Toggles:** Fade Previous Steps, Dimension Overlays, Exploded View (modular storage separation), Day / Night Lighting (5V USB warm LEDs and bloom), Show Idols, Show Table, Auto-Camera, and Reset View.

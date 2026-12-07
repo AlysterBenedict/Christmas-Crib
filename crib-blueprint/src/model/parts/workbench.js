@@ -1,22 +1,22 @@
 import * as THREE from 'three';
-import { P, STOCK } from '../units.js';
+import { P, STOCK, BASE_THICK } from '../units.js';
 import { makeMesh, makePart, getIceCreamStickGeometry } from './partHelper.js';
 
 /**
- * Virtual workbench shown ONLY in Steps 1-3 (removed at Step 4) and reference table below h=-0.47.
+ * Virtual workbench shown ONLY in Steps 1-3 (removed at Step 4) and reference table below h=-BASE_THICK.
  */
 export function buildWorkbenchAndTable() {
   const parts = [];
 
-  // Reference Table (below MDF board: top at h = -0.47, 34 x 18 x 1.2 top + 4 legs + cloth)
+  // Reference Table (below base mat: top at h = -BASE_THICK, 34 x 18 x 1.2 top + 4 legs + cloth)
   const tableGrp = new THREE.Group();
   const topMesh = makeMesh(new THREE.BoxGeometry(35.2, 1.2, 19.2), 'tableTop', true, true);
-  topMesh.position.copy(P(17, -0.47 - 0.6, 9));
+  topMesh.position.copy(P(17, -BASE_THICK - 0.6, 9));
   tableGrp.add(topMesh);
 
   // Drape cloth skirt on front and sides
   const skirtFront = makeMesh(new THREE.BoxGeometry(35.5, 4.5, 0.25), 'tableCloth', true, true);
-  skirtFront.position.copy(P(17, -2.7, -0.55));
+  skirtFront.position.copy(P(17, -BASE_THICK - 2.25, -0.55));
   tableGrp.add(skirtFront);
 
   const legPositions = [
@@ -27,7 +27,7 @@ export function buildWorkbenchAndTable() {
   ];
   for (const [lx, lz] of legPositions) {
     const leg = makeMesh(new THREE.BoxGeometry(1.8, 28.8, 1.8), 'tableTop', true, true);
-    leg.position.copy(P(lx, -16.1, lz));
+    leg.position.copy(P(lx, -BASE_THICK - 15.6, lz));
     tableGrp.add(leg);
   }
 
@@ -52,10 +52,12 @@ export function buildWorkbenchAndTable() {
   benchTop.position.copy(wbPos);
   kitGrp.add(benchTop);
 
-  // Small 2-sheet thermocol stack (for low 1-2" stepped ground terraces only)
-  const thermoStack = makeMesh(new THREE.BoxGeometry(5.5, 0.9, 4.0), 'thermocol');
-  thermoStack.position.set(wbPos.x + 5.5, wbPos.y + 0.85, wbPos.z - 3.2);
-  kitGrp.add(thermoStack);
+  // Extra raw square stick bundle (100% zero-foam all-wood craft build)
+  for (let i = 0; i < 12; i++) {
+    const extraSt = makeMesh(new THREE.BoxGeometry(10, STOCK.sq6.h, STOCK.sq6.w), 'woodRaw');
+    extraSt.position.set(wbPos.x + 4.8, wbPos.y + 0.55 + Math.floor(i / 4) * 0.28, wbPos.z - 3.6 + (i % 4) * 0.3);
+    kitGrp.add(extraSt);
+  }
 
   // Glue gun silhouette
   const gunGroup = new THREE.Group();
@@ -87,11 +89,11 @@ export function buildWorkbenchAndTable() {
     kitGrp.add(b);
   });
 
-  // Ice-cream stick packs (3 taller bundles for all-wood sanctuary + roof + fence)
-  for (let p = 0; p < 3; p++) {
+  // Ice-cream stick packs (4 taller bundles for 100% zero-foam wood build)
+  for (let p = 0; p < 4; p++) {
     for (let s = 0; s < 22; s++) {
       const stick = makeMesh(getIceCreamStickGeometry(), 'icsRaw');
-      stick.position.set(wbPos.x - 6.2 + p * 4.9, wbPos.y + 0.5 + s * 0.085, wbPos.z - 2.6);
+      stick.position.set(wbPos.x - 6.8 + p * 4.5, wbPos.y + 0.5 + s * 0.085, wbPos.z - 2.6);
       stick.rotation.y = (s % 2) * 0.04;
       kitGrp.add(stick);
     }
@@ -105,7 +107,7 @@ export function buildWorkbenchAndTable() {
       removeStep: 4,
       object3D: kitGrp,
       label: 'Workbench Materials & Tools Kit',
-      dimsText: '6 mm sticks, 550+ ICS bundles, paints, glue gun & saw',
+      dimsText: '100% zero-foam 6 mm sticks, 750+ ICS bundles, paints, glue gun & saw',
       explode: [0, 2, 0],
       isEnvelopeExempt: true
     })

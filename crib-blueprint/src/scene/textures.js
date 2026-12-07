@@ -376,11 +376,12 @@ function drawGridOverlay() {
 
   zoneBox(0.5, 17.2, 33.5, 17.8, 'BACKDROP SLOT (z=17.5")', 'rgba(147, 197, 253, 1)');
   zoneBox(6.5, 9, 19.5, 16.7, 'WOOD SANCTUARY (x 6.5-19.5)', 'rgba(251, 191, 36, 1)');
+  zoneBox(19.7, 9.2, 22.3, 13.2, 'HAY AWNING', 'rgba(251, 146, 60, 1)');
   zoneBox(6, 4.5, 20, 9, 'STABLE (x 6-20, z 4.5-9)', 'rgba(245, 158, 11, 1)');
-  zoneBox(21, 9, 34, 18, 'TERRACE L1 (x 21-34)', 'rgba(167, 243, 208, 1)');
-  zoneBox(26, 13, 34, 18, 'TERRACE L2 (+2")', 'rgba(110, 231, 183, 1)');
+  zoneBox(22.4, 9, 33.6, 16.4, 'COURTYARD L1 (x 22.4-33.6)', 'rgba(167, 243, 208, 1)');
+  zoneBox(25.6, 12.2, 33.6, 16.4, 'INN + PALMS L2 (+2")', 'rgba(110, 231, 183, 1)');
   zoneBox(0.75, 1, 6, 6, 'SHEEP PEN (0.75-6)', 'rgba(253, 186, 116, 1)');
-  zoneBox(0.5, 7, 5, 11, 'MEADOW MOUND', 'rgba(134, 239, 172, 1)');
+  zoneBox(0.6, 7.2, 5, 11, 'SHEPHERD DECK (+0.75")', 'rgba(134, 239, 172, 1)');
 
   // Well circle at (2.5, 12)
   ctx.strokeStyle = '#93c5fd';
