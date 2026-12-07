@@ -292,18 +292,6 @@ export function computeBOM(parts, steps) {
       notes: 'Suspends the Gloria Angel invisibly from backdrop top.'
     },
     {
-      id: 'blu_tack',
-      category: 'Adhesives & Hardware',
-      name: 'Reusable Mounting Putty (Blu-Tack)',
-      spec: '50 g strip pack',
-      qty: 1,
-      unit: 'pack',
-      minPrice: 50,
-      maxPrice: 70,
-      shop: 'Stationery Shop',
-      notes: 'Holds idols & USB hub securely yet remains 100% removable.'
-    },
-    {
       id: 'sandpaper',
       category: 'Adhesives & Hardware',
       name: 'Sandpaper Sheets (120 & 220 Grit)',

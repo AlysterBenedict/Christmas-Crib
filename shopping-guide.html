@@ -299,10 +299,10 @@
     <div class="hdr-inner">
       <div class="hdr-title">
         <h1>Christmas Crib — Shopkeeper Guide</h1>
-        <div id="hdr-stats" class="hdr-stats">Bought: <strong>0 / 26</strong></div>
+        <div id="hdr-stats" class="hdr-stats">Bought: <strong>0 / 25</strong></div>
       </div>
       <div class="controls">
-        <button class="pill active" data-filter="all">All (26)</button>
+        <button class="pill active" data-filter="all">All (25)</button>
         <button class="pill" data-filter="todo">To Buy</button>
         <button class="pill" data-filter="bought">Bought</button>
         <button id="btn-reset" class="reset-btn">Reset</button>
@@ -453,13 +453,6 @@
         spec: '10 m transparent nylon thread spool',
         qty: '1 spool (10 m)', price: 'Rs. 25–40', min: 25, max: 40,
         query: 'clear nylon fishing line 0.5mm craft spool'
-      },
-      {
-        id: 'blu_tack', category: 'Adhesives & Hardware',
-        name: 'Reusable Mounting Putty (Blu-Tack)',
-        spec: '50 g removable adhesive putty pack',
-        qty: '1 pack (50 g)', price: 'Rs. 50–70', min: 50, max: 70,
-        query: 'Fevistik Blu Tack reusable mounting putty'
       },
       {
         id: 'sandpaper', category: 'Adhesives & Hardware',
@@ -656,13 +649,6 @@
             <ellipse cx="50" cy="70" rx="24" ry="8" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
             <path d="M68,45 Q88,52 84,78" stroke="#0284c7" stroke-width="1.5" fill="none" stroke-dasharray="3,2"/>
             <text x="50" y="53" font-size="8.5" font-weight="bold" text-anchor="middle" fill="#0f172a">0.5 mm</text>
-          `);
-        case 'blu_tack':
-          return wrap(`
-            <rect x="20" y="24" width="60" height="52" rx="6" fill="#fef08a" stroke="#2563eb" stroke-width="2"/>
-            <rect x="28" y="38" width="44" height="10" rx="3" fill="#38bdf8"/>
-            <rect x="28" y="52" width="44" height="10" rx="3" fill="#38bdf8"/>
-            <text x="50" y="34" font-size="8" font-weight="bold" text-anchor="middle" fill="#1e3a8a">PUTTY TACK</text>
           `);
         case 'sandpaper':
           return wrap(`

@@ -1120,7 +1120,7 @@ export const STEPS = [
       'Leave enough slack on String A’s plug so you can unplug and lift the modular grotto out easily after Christmas!'
     ],
     safety: 'Use a certified 5 V 2 A phone charger adapter; never pinch the USB cable tightly under the base mat.',
-    glue: 'Hot glue + Velcro strip for hub',
+    glue: 'Hot glue + masking tape loop for hub',
     dryTime: '5 min',
     add: ['light_c_hub'],
     remove: [],
@@ -1259,10 +1259,10 @@ export const STEPS = [
       'Place standing Joseph (6.5 in) to the right of the manger at (15.2 in, 7.5 in) angled toward the Child — comfortably framed inside the 4.6 in center bay under the 10.5 in header.'
     ],
     tips: [
-      'Never permanently glue Plaster of Paris idols! Use small reusable Blu-Tack / mounting putty pads under idol bases if needed.'
+      'Never permanently glue Plaster of Paris idols! Let them stand freely or use a tiny rolled loop of masking tape underneath if needed.'
     ],
     safety: 'Handle Plaster of Paris figures carefully when reaching beneath the stable header.',
-    glue: 'Optional reusable Blu-Tack pads (keep idols removable)',
+    glue: 'None (free-standing, or optional masking tape loop)',
     dryTime: '0 min',
     add: ['idol_holy_family'],
     remove: [],
@@ -1271,7 +1271,7 @@ export const STEPS = [
       { from: [10.9, 4.8, 7.0], to: [15.2, 6.7, 7.5], label: 'Holy Family centered in 4.6" bay' }
     ],
     camera: { pos: [13, 8.5, -10], target: [13, 3.2, 7.5] },
-    materialsUsed: [{ mat: 'blu_tack', qty: 'Optional removable putty pads' }]
+    materialsUsed: []
   },
   {
     id: 44,
@@ -1311,7 +1311,7 @@ export const STEPS = [
       'Angling one sheep walking out through the open gate brings the scene to life immediately.'
     ],
     safety: 'Keep figures well clear of the open front-left table edge.',
-    glue: 'Optional Blu-Tack',
+    glue: 'None (free-standing)',
     dryTime: '0 min',
     add: ['idol_shepherds_sheep'],
     remove: [],
@@ -1336,7 +1336,7 @@ export const STEPS = [
       'Positioning the tallest King or camel slightly further right creates a natural ascending visual triangle leading the eye to the manger.'
     ],
     safety: 'Ensure the camel sits stably flat inside x = 33.5 in.',
-    glue: 'Optional Blu-Tack',
+    glue: 'None (free-standing)',
     dryTime: '0 min',
     add: ['idol_kings_camel'],
     remove: [],
@@ -1358,10 +1358,10 @@ export const STEPS = [
       'Confirm both angels sit comfortably below the 24 in (61 cm) height limit.'
     ],
     tips: [
-      'Use a tiny dot of Blu-Tack behind the hanging angel’s back against the backdrop so it never spins sideways in drafts.'
+      'Use a tiny rolled loop of masking tape behind the hanging angel’s back against the backdrop so it never spins sideways in drafts.'
     ],
     safety: 'Double-knot the fishing line securely (square knot + tiny dab of glue) so the Plaster of Paris angel cannot slip.',
-    glue: 'Fishing line + Blu-Tack stabilizer',
+    glue: 'Fishing line + masking tape loop',
     dryTime: '0 min',
     add: ['idol_angels'],
     remove: [],
